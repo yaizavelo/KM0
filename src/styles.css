@@ -1,0 +1,205 @@
+/* KM0 — mojón de kilómetro cero: verde bosque de las señales de carretera, naranja de pista, blanco limpio */
+:root {
+  color-scheme: light;
+  --verde: #0f3d2e; --verde2: #16543f; --verdeclaro: #e5f0ea;
+  --naranja: #f05a28; --rojo: #d0312d; --amarillo: #e0a100; --azul: #2563a8;
+  --bg: #f3f5f4; --sup: #ffffff; --ink: #10201a; --mute: #5c6b64; --linea: #dfe5e2;
+  --carga: #f05a28; --descarga: #2f8f6b; --descanso: #7aa7d6; --competi: #b0306a; --pordef: #c4ccc8;
+  --r: 14px; --sombra: 0 1px 2px #0f3d2e14, 0 4px 14px #0f3d2e0d;
+}
+* { box-sizing: border-box; min-width: 0 }
+html, body, #root { height: 100% }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased }
+h1, h2, h3 { font-family: 'Barlow Condensed', Inter, sans-serif; letter-spacing: .01em; margin: 0; line-height: 1.1 }
+h1 { font-size: clamp(28px, 4vw, 38px) } h2 { font-size: 24px } h3 { font-size: 19px }
+a { color: var(--verde2) }
+button { font: inherit; color: inherit }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important } }
+
+/* ───── Estructura ───── */
+.app { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100% }
+.side { background: var(--verde); color: #fff; padding: 22px 14px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 0; height: 100vh }
+.marca { display: flex; align-items: center; gap: 10px; padding: 0 8px 20px; font: 700 30px 'Barlow Condensed', sans-serif }
+.marca img { width: 38px; height: 38px }
+.marca small { display: block; font: 500 12px Inter, sans-serif; opacity: .75; margin-top: 2px }
+.nav { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border-radius: 10px; color: #ffffffd0; text-decoration: none; font-weight: 500; border: 0; background: none; cursor: pointer; text-align: left; width: 100% }
+.nav:hover { background: #ffffff14; color: #fff }
+.nav.on { background: #fff; color: var(--verde) }
+.nav .cnt { margin-left: auto; background: var(--naranja); color: #fff; border-radius: 99px; font-size: 12px; padding: 1px 8px; font-weight: 700 }
+.side .yo { margin-top: auto; padding: 12px; border-top: 1px solid #ffffff22; font-size: 14px }
+.side .yo b { display: block }
+.side .yo button { margin-top: 8px; background: none; border: 1px solid #ffffff55; color: #fff; border-radius: 8px; padding: 6px 12px; cursor: pointer; display: inline-flex; gap: 6px; align-items: center }
+.main { padding: clamp(18px, 3vw, 36px); max-width: 1180px; width: 100%; margin: 0 auto }
+.bottom { display: none }
+@media (max-width: 860px) {
+  .app { grid-template-columns: minmax(0, 1fr) }
+  .side { display: none }
+  .main { padding: 16px 14px 96px }
+  .bottom { display: flex; position: fixed; inset: auto 0 0 0; background: var(--sup); border-top: 1px solid var(--linea); z-index: 20; padding-bottom: env(safe-area-inset-bottom) }
+  .bottom button { flex: 1; border: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 9px 2px 8px; font-size: 11px; color: var(--mute); cursor: pointer; position: relative }
+  .bottom button.on { color: var(--verde); font-weight: 700 }
+  .bottom button.on::before { content: ""; position: absolute; top: 0; left: 25%; right: 25%; height: 3px; background: var(--naranja); border-radius: 0 0 3px 3px }
+  .bottom .cnt { position: absolute; top: 4px; right: calc(50% - 20px); background: var(--naranja); color: #fff; border-radius: 99px; font-size: 10px; padding: 0 5px; font-weight: 700 }
+  .topm { display: flex !important }
+}
+.topm { display: none; align-items: center; gap: 10px; margin: -4px 0 14px; font: 700 24px 'Barlow Condensed', sans-serif; color: var(--verde) }
+.topm img { width: 30px }
+.topm button { margin-left: auto; border: 0; background: none; color: var(--mute); display: flex; gap: 4px; align-items: center; font: 500 14px Inter; cursor: pointer; min-height: 44px }
+
+/* ───── Bloques ───── */
+.titulo { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin-bottom: 20px }
+.titulo p { margin: 6px 0 0; color: var(--mute) }
+.card { background: var(--sup); border-radius: var(--r); box-shadow: var(--sombra); padding: 18px; border: 1px solid var(--linea) }
+.card > h3, .card > header { margin-bottom: 12px }
+.card > header { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap }
+.grid { display: grid; gap: 16px }
+.g2 { grid-template-columns: repeat(2, minmax(0, 1fr)) }
+.g3 { grid-template-columns: repeat(3, minmax(0, 1fr)) }
+.g4 { grid-template-columns: repeat(4, minmax(0, 1fr)) }
+.gauto { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) }
+@media (max-width: 900px) { .g3, .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+@media (max-width: 600px) { .g2, .g3 { grid-template-columns: minmax(0, 1fr) } }
+.stack > * + * { margin-top: 16px }
+.row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap }
+.mute { color: var(--mute) } .small { font-size: 14px }
+.sep { height: 1px; background: var(--linea); margin: 14px 0 }
+
+.stat { background: var(--sup); border: 1px solid var(--linea); border-radius: var(--r); padding: 16px; display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; box-shadow: var(--sombra); border-left: 5px solid var(--s, var(--verde)) }
+.stat svg { grid-row: span 2; color: var(--s, var(--verde)) }
+.stat b { font: 700 32px/1 'Barlow Condensed', sans-serif }
+.stat span { color: var(--mute); font-size: 14px }
+
+/* ───── Botones ───── */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 10px; border: 1px solid transparent; font-weight: 600; cursor: pointer; white-space: nowrap; transition: transform .08s, background .15s }
+.btn:active { transform: scale(.98) }
+.btn:disabled { opacity: .55; cursor: default }
+.btn.pri { background: var(--verde); color: #fff } .btn.pri:hover { background: var(--verde2) }
+.btn.acc { background: var(--naranja); color: #fff }
+.btn.sec { background: var(--sup); border-color: var(--linea); color: var(--ink) } .btn.sec:hover { border-color: var(--verde) }
+.btn.ghost { background: none; color: var(--verde2); padding: 0 10px }
+.btn.danger { background: var(--rojo); color: #fff }
+.btn.mini { min-height: 36px; padding: 0 12px; font-size: 14px }
+.btn.big { min-height: 56px; font-size: 18px; width: 100% }
+.icon { border: 0; background: none; width: 40px; height: 40px; display: grid; place-items: center; border-radius: 10px; cursor: pointer; color: var(--mute) }
+.icon:hover { background: var(--bg); color: var(--ink) }
+:focus-visible { outline: 3px solid var(--naranja); outline-offset: 2px }
+
+/* ───── Formularios ───── */
+.form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 16px }
+@media (max-width: 600px) { .form { grid-template-columns: minmax(0, 1fr) } }
+.field { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600 }
+.field.full { grid-column: 1 / -1 }
+.field small { color: var(--mute); font-weight: 400 }
+.req { color: var(--rojo); font-style: normal }
+input, select, textarea { font: 16px Inter, sans-serif; color: var(--ink); background: var(--sup); border: 1px solid #c9d3ce; border-radius: 10px; padding: 11px 12px; width: 100%; min-height: 46px }
+textarea { min-height: 84px; resize: vertical }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--verde); border-color: var(--verde) }
+input[type=range] { padding: 0; min-height: 36px; accent-color: var(--naranja) }
+.acciones { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; flex-wrap: wrap; grid-column: 1 / -1 }
+.chips { display: flex; gap: 8px; flex-wrap: wrap }
+.chip { border: 1px solid #c9d3ce; background: var(--sup); border-radius: 99px; min-height: 44px; padding: 0 16px; cursor: pointer; font-weight: 500 }
+.chip.on { background: var(--verde); color: #fff; border-color: var(--verde) }
+
+/* ───── Etiquetas, tablas, listas ───── */
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 99px; font-size: 13px; font-weight: 600; background: color-mix(in srgb, var(--b, var(--verde)) 14%, white); color: color-mix(in srgb, var(--b, var(--verde)) 80%, black); white-space: nowrap }
+.badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--b, var(--verde)) }
+.tabla { width: 100%; border-collapse: collapse; font-size: 15px }
+.tabla th { text-align: left; font-size: 13px; color: var(--mute); font-weight: 600; padding: 8px 10px; border-bottom: 1px solid var(--linea) }
+.tabla td { padding: 11px 10px; border-bottom: 1px solid var(--linea); vertical-align: middle }
+.tabla tr:last-child td { border-bottom: 0 }
+.tabla .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap }
+.scroll { overflow-x: auto }
+.lista { list-style: none; margin: 0; padding: 0 }
+.lista li { display: flex; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--linea) }
+.lista li:last-child { border-bottom: 0 }
+.lista .grow { flex: 1 }
+.empty { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; padding: 30px 16px; color: var(--mute) }
+.empty b { color: var(--ink); font-size: 17px }
+.empty svg { color: var(--pordef) }
+.spin { display: flex; gap: 10px; align-items: center; color: var(--mute); padding: 30px; justify-content: center }
+.rot { animation: rot 1s linear infinite } @keyframes rot { to { transform: rotate(360deg) } }
+.errbox { display: flex; gap: 12px; align-items: center; background: #fdecea; color: #7a1d1a; border-radius: 12px; padding: 14px 16px; flex-wrap: wrap }
+.errbox div { flex: 1 }
+.aviso { background: var(--verdeclaro); border-radius: 12px; padding: 12px 14px; font-size: 14px; color: var(--verde) }
+
+/* ───── Pestañas ───── */
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--linea); margin-bottom: 18px; overflow-x: auto; scrollbar-width: none }
+.tabs button { border: 0; background: none; padding: 12px 14px; display: flex; gap: 6px; align-items: center; color: var(--mute); font-weight: 600; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; min-height: 44px }
+.tabs button.on { color: var(--verde); border-color: var(--naranja) }
+
+/* ───── Modal y avisos ───── */
+.modal { border: 0; border-radius: 18px; padding: 0; width: min(640px, 96vw); max-height: 92vh; box-shadow: 0 20px 60px #0004; color: var(--ink) }
+.modal::backdrop { background: #0f3d2e66 }
+.mhead { display: flex; align-items: center; justify-content: space-between; padding: 16px 18px 12px 22px; border-bottom: 1px solid var(--linea); position: sticky; top: 0; background: #fff; z-index: 1 }
+.mbody { padding: 20px 22px 22px }
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 20px); background: var(--verde); color: #fff; padding: 12px 18px; border-radius: 12px; font-weight: 500; opacity: 0; pointer-events: none; transition: .2s; z-index: 100; max-width: min(520px, 92vw); box-shadow: 0 10px 30px #0003 }
+.toast.on { opacity: 1; transform: translate(-50%, 0) }
+.toast.error { background: var(--rojo) }
+@media (max-width: 860px) { .toast { bottom: 84px } }
+
+/* ───── Gráficas y barras ───── */
+.linea { width: 100%; height: 48px; display: block }
+.linea.vacia { font-size: 13px; color: var(--mute); display: grid; place-items: center; background: var(--bg); border-radius: 8px }
+.barra { height: 10px; background: var(--bg); border-radius: 99px; overflow: hidden }
+.barra i { display: block; height: 100%; border-radius: 99px; transition: width .4s }
+.tend { display: grid; grid-template-columns: 110px 1fr 70px; gap: 12px; align-items: center; padding: 8px 0 }
+.tend span { font-size: 14px; color: var(--mute) } .tend b { text-align: right; font-variant-numeric: tabular-nums }
+
+/* ───── Calendario de plan ───── */
+.cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px }
+.cal .dow { font-size: 12px; color: var(--mute); text-align: center; font-weight: 600; padding-bottom: 2px }
+.dia { border: 1px solid var(--linea); border-radius: 10px; background: var(--sup); min-height: 78px; padding: 6px 7px; text-align: left; cursor: pointer; display: flex; flex-direction: column; gap: 3px; position: relative; border-top: 5px solid var(--td, var(--pordef)) }
+.dia:hover { border-color: var(--verde) }
+.dia.hoy { outline: 2px solid var(--naranja); outline-offset: 1px }
+.dia.fuera { visibility: hidden }
+.dia .n { font-weight: 700; font-size: 15px }
+.dia .ic { display: flex; gap: 4px; flex-wrap: wrap; color: var(--mute) }
+.dia .t { font-size: 11px; color: var(--mute); line-height: 1.2 }
+@media (max-width: 600px) { .dia { min-height: 58px; padding: 4px } .dia .t { display: none } .cal { gap: 4px } }
+.leyenda { display: flex; gap: 6px 14px; flex-wrap: wrap; font-size: 13px; color: var(--mute); margin-top: 12px }
+.leyenda span { display: inline-flex; align-items: center; gap: 6px }
+.leyenda span::before { content: ""; width: 12px; height: 12px; border-radius: 3px; background: var(--c) }
+
+/* ───── Tarjetas de atleta ───── */
+.atl { display: flex; gap: 14px; align-items: center; cursor: pointer; text-align: left; width: 100%; font: inherit }
+.atl:hover { border-color: var(--verde) }
+.avatar { width: 48px; height: 48px; border-radius: 50%; background: var(--verdeclaro); color: var(--verde); display: grid; place-items: center; font: 700 20px 'Barlow Condensed', sans-serif; flex: none }
+.avatar.xl { width: 72px; height: 72px; font-size: 30px }
+.semaforo { width: 12px; height: 12px; border-radius: 50%; flex: none }
+
+/* ───── Atleta: pantalla Hoy ───── */
+.hero { background: var(--verde); color: #fff; border-radius: 20px; padding: 22px; position: relative; overflow: hidden }
+.hero h1 { color: #fff }
+.hero p { margin: 6px 0 0; opacity: .85 }
+.hero::after { content: ""; position: absolute; right: -40px; bottom: -60px; width: 220px; height: 220px; border-radius: 50%; border: 26px solid #ffffff12 }
+.hero .km { position: absolute; right: 18px; top: 16px; background: #fff; color: var(--verde); border-radius: 12px 12px 4px 4px; padding: 6px 12px 4px; text-align: center; font: 700 13px 'Barlow Condensed'; border-top: 5px solid var(--naranja) }
+.hero .km b { display: block; font-size: 30px; line-height: 1 }
+.cta { display: flex; gap: 14px; align-items: center; background: #fff4ef; border: 2px dashed var(--naranja); border-radius: var(--r); padding: 16px; cursor: pointer; width: 100%; text-align: left; font: inherit }
+.cta svg { color: var(--naranja); flex: none }
+.ejer { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 10px 0; border-bottom: 1px solid var(--linea) }
+.ejer:last-child { border-bottom: 0 }
+.ejer small { color: var(--mute) }
+.escala { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px }
+.escala button { border: 2px solid var(--linea); background: var(--sup); border-radius: 12px; padding: 12px 4px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 13px; min-height: 76px }
+.escala button b { font: 700 24px 'Barlow Condensed' }
+.escala button.on { border-color: var(--verde); background: var(--verdeclaro); color: var(--verde) }
+.rango { display: flex; align-items: center; gap: 14px }
+.rango output { font: 700 28px 'Barlow Condensed'; min-width: 64px; text-align: right; color: var(--verde) }
+
+/* ───── Acceso ───── */
+.auth { min-height: 100%; display: grid; grid-template-columns: 1fr 1fr }
+.auth .izq { background: var(--verde); color: #fff; padding: 48px; display: flex; flex-direction: column; justify-content: space-between; position: relative; overflow: hidden }
+.auth .izq h1 { font-size: clamp(44px, 6vw, 76px); color: #fff }
+.auth .izq p { font-size: 18px; opacity: .85; max-width: 420px }
+.auth .mojon { position: absolute; right: -30px; bottom: -20px; width: 300px; opacity: .14 }
+.auth .der { display: grid; place-items: center; padding: 32px 20px }
+.auth form { width: min(400px, 100%); display: flex; flex-direction: column; gap: 14px }
+@media (max-width: 800px) { .auth { grid-template-columns: 1fr } .auth .izq { padding: 28px 22px 26px } .auth .izq .pie { display: none } .auth .mojon { width: 160px } }
+
+/* ───── Ajustes tras revisión ───── */
+.marca img, .topm img { background: #fff; border-radius: 9px; padding: 3px }
+.topm img { background: none; padding: 0 }
+.tabs button, .chip, .badge, .badge::before, .btn, .avatar, .semaforo { flex: none }
+.lista li { flex-wrap: wrap }
+.lista li > .grow { flex: 1 1 220px }
+.lista li > .acts { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end }
