@@ -1,0 +1,9 @@
+{
+  // Publicación en Cloudflare: sirve la app ya compilada (carpeta dist)
+  "name": "km0",
+  "compatibility_date": "2025-06-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
