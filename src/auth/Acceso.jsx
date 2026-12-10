@@ -5,7 +5,7 @@ import { Btn, Field, Tabs, useToast } from '../ui/ui'
 
 const Lado = () => (
   <div className="izq">
-    <div className="row"><img src="/km0.svg" alt="" width="46" /><b style={{ font: "700 26px 'Barlow Condensed'" }}>KM0</b></div>
+    <div className="row"><img src="/km0.svg" alt="" width="46" style={{ background: '#fff', borderRadius: 10, padding: 4 }} /><b style={{ font: "700 26px 'Barlow Condensed'" }}>KM0</b></div>
     <div>
       <h1>Cada kilómetro empieza en cero.</h1>
       <p>Planes, entrenos, nutrición y bienestar del atleta en un solo sitio, para el atleta y para su equipo de profesionales.</p>

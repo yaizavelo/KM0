@@ -1,8 +1,8 @@
 import { createClient } from '@supabase/supabase-js'
 
 // La clave publicable es segura en el navegador: los datos están protegidos por las reglas de seguridad (RLS) de la base de datos.
-const URL = import.meta.env.VITE_SUPABASE_URL || 'https://xprcwayjozoprnbleaxf.supabase.co'
-const KEY = import.meta.env.VITE_SUPABASE_KEY || 'sb_publishable_LrYRE4vv1GjpqXfHlyCmvw_CzmGj_7R'
+const URL = import.meta.env.VITE_SUPABASE_URL || 'https://phocmxoqglbyruspjiih.supabase.co'
+const KEY = import.meta.env.VITE_SUPABASE_KEY || 'sb_publishable_4NqONkFNovO1OIgxxLP-gA_PMxW9039'
 
 export const sb = createClient(URL, KEY, { auth: { persistSession: true, autoRefreshToken: true } })
 

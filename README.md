@@ -2,7 +2,7 @@
 
 App web para el seguimiento de atletas. La usan los atletas y su equipo de profesionales (entrenamiento, psicología y nutrición). Está construida a partir del modelo entidad-correspondencia del proyecto.
 
-- **Base de datos y cuentas:** Supabase (proyecto `KM0`, región París).
+- **Base de datos y cuentas:** Supabase (proyecto `KM0`, ref. `phocmxoqglbyruspjiih`, región París).
 - **Código:** este repositorio (React + Vite).
 - **Publicación:** Cloudflare Pages, conectado a este repositorio. Cada cambio que se sube a `main` se publica solo.
 
