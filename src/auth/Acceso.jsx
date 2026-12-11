@@ -9,11 +9,6 @@ const Lado = () => (
       <div className="row marca-acc"><img src="/km0.svg" alt="" width="40" /><b>KM0</b></div>
       <h1>Cada kilómetro<br />empieza en <em>cero.</em></h1>
       <p>Planes, entrenos, nutrición y bienestar del atleta, en un solo sitio y con todo su equipo.</p>
-      <figure className="cita">
-        <span className="comilla" aria-hidden>“</span>
-        <blockquote>El talento sin trabajo no es nada, y el trabajo sin talento tampoco.</blockquote>
-        <figcaption>Cristiano Ronaldo</figcaption>
-      </figure>
     </div>
     <svg className="paisaje" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax slice" aria-hidden>
       <defs>
