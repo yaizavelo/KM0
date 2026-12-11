@@ -9,6 +9,10 @@ const Lado = () => (
     <div>
       <h1>Cada kilómetro empieza en cero.</h1>
       <p>Planes, entrenos, nutrición y bienestar del atleta en un solo sitio, para el atleta y para su equipo de profesionales.</p>
+      <figure className="cita">
+        <blockquote>«El talento sin trabajo no es nada, y el trabajo sin talento tampoco.»</blockquote>
+        <figcaption>— Cristiano Ronaldo</figcaption>
+      </figure>
     </div>
     <p className="pie small" style={{ opacity: .6 }}>Entrenadores · Psicólogos · Nutricionistas · Atletas</p>
     <img className="mojon" src="/km0.svg" alt="" />
