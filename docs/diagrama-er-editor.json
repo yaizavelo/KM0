@@ -7,40 +7,116 @@
    "y": 520,
    "atributos": [
     {
+     "id": "crib_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "crib_a2",
      "nombre": "DNI profesional",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "crib_a3",
      "nombre": "Clave cribado",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "crib_a4",
      "nombre": "Fecha realización",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "crib_a5",
      "nombre": "Nombre cuestionario",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "crib_a6",
      "nombre": "Resultado",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "crib_a7",
      "nombre": "Observaciones",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave cribado"
+   ],
+   "clavePrimaria": [
+    "Clave cribado"
    ]
   },
   {
@@ -50,50 +126,146 @@
    "y": 520,
    "atributos": [
     {
+     "id": "atl_a1",
      "nombre": "DNI atleta",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a2",
      "nombre": "DNI profesional",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "atl_a3",
      "nombre": "Nombre",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a4",
      "nombre": "Fecha de nacimiento",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a5",
      "nombre": "Sexo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a6",
      "nombre": "Altura",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a7",
      "nombre": "Peso",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a8",
      "nombre": "Deporte",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "atl_a9",
      "nombre": "Contacto (email, teléfono...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "DNI atleta"
+   ],
+   "clavePrimaria": [
+    "DNI atleta"
    ]
   },
   {
@@ -103,25 +275,71 @@
    "y": 910,
    "atributos": [
     {
+     "id": "prof_a1",
      "nombre": "DNI profesional",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "prof_a2",
      "nombre": "Nombre",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "prof_a3",
      "nombre": "Especialidad (entrenador, psicólogo, nutricionista)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "prof_a4",
      "nombre": "Contacto (email, teléfono...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "DNI profesional"
+   ],
+   "clavePrimaria": [
+    "DNI profesional"
    ]
   },
   {
@@ -131,30 +349,88 @@
    "y": 170,
    "atributos": [
     {
+     "id": "car_a1",
      "nombre": "Nombre de la carrera",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "car_a2",
      "nombre": "Fecha de la carrera",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "car_a3",
      "nombre": "Distancia de la carrera",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "car_a4",
      "nombre": "Lugar de la carrera",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "car_a5",
      "nombre": "Tipo de carrera (asfalto, trail...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
+   ],
+   "clavePrimaria": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
    ]
   },
   {
@@ -164,50 +440,146 @@
    "y": 520,
    "atributos": [
     {
+     "id": "plan_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "plan_a2",
      "nombre": "DNI profesional",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "plan_a3",
      "nombre": "Fecha de inicio",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "plan_a4",
      "nombre": "Clave del plan",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "plan_a5",
      "nombre": "Fecha de fin",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "plan_a6",
      "nombre": "Objetivo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "plan_a7",
      "nombre": "Descripción objetivo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "plan_a8",
      "nombre": "Nombre de la carrera",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "plan_a9",
      "nombre": "Fecha de la carrera",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     }
+   ],
+   "clave": [
+    "Clave del plan"
+   ],
+   "clavePrimaria": [
+    "Clave del plan"
    ]
   },
   {
@@ -217,30 +589,86 @@
    "y": 520,
    "atributos": [
     {
+     "id": "dia_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "dia_a2",
      "nombre": "Fecha",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "dia_a3",
      "nombre": "Clave del plan",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "dia_a4",
      "nombre": "Tipo de día (carga, descanso...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "dia_a5",
      "nombre": "Observaciones",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave del plan"
+   ],
+   "clavePrimaria": [
+    "Clave del plan"
    ]
   },
   {
@@ -250,30 +678,88 @@
    "y": 900,
    "atributos": [
     {
+     "id": "reg_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "reg_a2",
      "nombre": "Fecha del registro",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "reg_a3",
      "nombre": "Hora del registro",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "reg_a4",
      "nombre": "Kcal",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "reg_a5",
      "nombre": "Clave del plan",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     }
+   ],
+   "clave": [
+    "Fecha del registro",
+    "Hora del registro"
+   ],
+   "clavePrimaria": [
+    "Fecha del registro",
+    "Hora del registro"
    ]
   },
   {
@@ -283,50 +769,146 @@
    "y": 1300,
    "atributos": [
     {
+     "id": "pau_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "pau_a2",
      "nombre": "DNI profesional",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "pau_a3",
      "nombre": "Fecha de la pauta",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "pau_a4",
      "nombre": "Clave del plan",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "pau_a5",
      "nombre": "Kcal",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "pau_a6",
      "nombre": "Macronutrientes (proteínas...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "pau_a7",
      "nombre": "Hidratación (litros)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "pau_a8",
      "nombre": "Suplementación",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "pau_a9",
      "nombre": "Observaciones",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave del plan"
+   ],
+   "clavePrimaria": [
+    "Clave del plan"
    ]
   },
   {
@@ -336,40 +918,116 @@
    "y": 910,
    "atributos": [
     {
+     "id": "ses_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "ses_a2",
      "nombre": "Clave de la sesión",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ses_a3",
      "nombre": "Clave del plan",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "ses_a4",
      "nombre": "Fecha",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ses_a5",
      "nombre": "Hora de inicio",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ses_a6",
      "nombre": "Hora de finalización",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ses_a7",
      "nombre": "Tipo (fuerza/ resistencia)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave de la sesión"
+   ],
+   "clavePrimaria": [
+    "Clave de la sesión"
    ]
   },
   {
@@ -379,45 +1037,131 @@
    "y": 1320,
    "atributos": [
     {
+     "id": "fue_a1",
      "nombre": "Clave de la sesión",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "fue_a2",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "fue_a3",
      "nombre": "Nombre del ejercicio",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "fue_a4",
      "nombre": "Series",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "fue_a5",
      "nombre": "Repeticiones",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "fue_a6",
      "nombre": "Carga (kg)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "fue_a7",
      "nombre": "Descanso entre series (minutos)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "fue_a8",
      "nombre": "RIR",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave de la sesión"
+   ],
+   "clavePrimaria": [
+    "Clave de la sesión"
    ]
   },
   {
@@ -427,30 +1171,86 @@
    "y": 1320,
    "atributos": [
     {
+     "id": "res_a1",
      "nombre": "Clave de la sesión",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "res_a2",
      "nombre": "Zonas de frecuencia cardiaca",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "res_a3",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "res_a4",
      "nombre": "Modalidad (carrera/bici...)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "res_a5",
      "nombre": "Distancia (km)",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave de la sesión"
+   ],
+   "clavePrimaria": [
+    "Clave de la sesión"
    ]
   },
   {
@@ -460,50 +1260,150 @@
    "y": 520,
    "atributos": [
     {
+     "id": "chk_a1",
      "nombre": "DNI atleta",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "chk_a2",
      "nombre": "Fecha del check-in",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a3",
      "nombre": "Hora del check-in",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a4",
      "nombre": "Horas de sueño",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a5",
      "nombre": "Nivel de dolor muscular",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a6",
      "nombre": "Estado de ánimo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a7",
      "nombre": "Frecuencia cardiaca en reposo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a8",
      "nombre": "Comentarios/Observaciones",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "chk_a9",
      "nombre": "Clave del plan",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     }
+   ],
+   "clave": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
+   ],
+   "clavePrimaria": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
    ]
   },
   {
@@ -513,55 +1413,163 @@
    "y": 520,
    "atributos": [
     {
+     "id": "ale_a1",
      "nombre": "DNI atleta",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "ale_a2",
      "nombre": "Fecha de la alerta",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a3",
      "nombre": "Hora de alerta",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a4",
      "nombre": "Tipo de alerta",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a5",
      "nombre": "Clave alerta",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a6",
      "nombre": "Nivel de gravedad",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a7",
      "nombre": "Descripción",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "ale_a8",
      "nombre": "Fecha del check-in",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "ale_a9",
      "nombre": "Hora del check-in",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "ale_a10",
      "nombre": "Clave del plan",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     }
+   ],
+   "clave": [
+    "DNI atleta",
+    "Clave alerta"
+   ],
+   "clavePrimaria": [
+    "DNI atleta",
+    "Clave alerta"
    ]
   },
   {
@@ -571,25 +1579,71 @@
    "y": 1000,
    "atributos": [
     {
+     "id": "apo_a1",
      "nombre": "ID profesional",
      "clave": false,
-     "foranea": true
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "apo_a2",
      "nombre": "Clave de apoyo",
      "clave": true,
-     "foranea": false
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "apo_a3",
      "nombre": "Tipo de apoyo",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     },
     {
+     "id": "apo_a4",
      "nombre": "Descripción",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
     }
+   ],
+   "clave": [
+    "Clave de apoyo"
+   ],
+   "clavePrimaria": [
+    "Clave de apoyo"
    ]
   }
  ],
@@ -600,19 +1654,73 @@
    "x": 500,
    "y": 520,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
      "nombreEntidad": "ATLETA",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "crib",
+     "entidadId": "crib",
+     "idEntidad": "crib",
+     "destino": "crib",
+     "a": "crib",
+     "to": "crib",
+     "target": "crib",
      "nombreEntidad": "CRIBADO TCA/ENCUESTA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "crib",
+     "entidadId": "crib",
+     "idEntidad": "crib",
+     "destino": "crib",
+     "a": "crib",
+     "to": "crib",
+     "target": "crib",
+     "nombreEntidad": "CRIBADO TCA/ENCUESTA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "atl",
+    "crib"
    ]
   },
   {
@@ -621,19 +1729,73 @@
    "x": 220,
    "y": 910,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
      "nombreEntidad": "PROFESIONAL",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "crib",
+     "entidadId": "crib",
+     "idEntidad": "crib",
+     "destino": "crib",
+     "a": "crib",
+     "to": "crib",
+     "target": "crib",
      "nombreEntidad": "CRIBADO TCA/ENCUESTA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "crib",
+     "entidadId": "crib",
+     "idEntidad": "crib",
+     "destino": "crib",
+     "a": "crib",
+     "to": "crib",
+     "target": "crib",
+     "nombreEntidad": "CRIBADO TCA/ENCUESTA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "prof",
+    "crib"
    ]
   },
   {
@@ -642,19 +1804,73 @@
    "x": 780,
    "y": 745,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
      "nombreEntidad": "PROFESIONAL",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
      "nombreEntidad": "ATLETA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "prof",
+    "atl"
    ]
   },
   {
@@ -663,19 +1879,73 @@
    "x": 1060,
    "y": 520,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
      "nombreEntidad": "ATLETA",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
      "nombreEntidad": "PLAN DE PREPARACIÓN",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "atl",
+     "entidadId": "atl",
+     "idEntidad": "atl",
+     "destino": "atl",
+     "a": "atl",
+     "to": "atl",
+     "target": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "atl",
+    "plan"
    ]
   },
   {
@@ -684,19 +1954,73 @@
    "x": 1060,
    "y": 745,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
      "nombreEntidad": "PROFESIONAL",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
      "nombreEntidad": "PLAN DE PREPARACIÓN",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "prof",
+    "plan"
    ]
   },
   {
@@ -705,19 +2029,73 @@
    "x": 780,
    "y": 1300,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
      "nombreEntidad": "PROFESIONAL",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "pau",
+     "entidadId": "pau",
+     "idEntidad": "pau",
+     "destino": "pau",
+     "a": "pau",
+     "to": "pau",
+     "target": "pau",
      "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "entidadId": "prof",
+     "idEntidad": "prof",
+     "destino": "prof",
+     "a": "prof",
+     "to": "prof",
+     "target": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "pau",
+     "entidadId": "pau",
+     "idEntidad": "pau",
+     "destino": "pau",
+     "a": "pau",
+     "to": "pau",
+     "target": "pau",
+     "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "prof",
+    "pau"
    ]
   },
   {
@@ -726,19 +2104,73 @@
    "x": 1340,
    "y": 325,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
      "nombreEntidad": "PLAN DE PREPARACIÓN",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     },
     {
      "entidad": "car",
+     "entidadId": "car",
+     "idEntidad": "car",
+     "destino": "car",
+     "a": "car",
+     "to": "car",
+     "target": "car",
      "nombreEntidad": "CARRERA",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    },
+    {
+     "entidad": "car",
+     "entidadId": "car",
+     "idEntidad": "car",
+     "destino": "car",
+     "a": "car",
+     "to": "car",
+     "target": "car",
+     "nombreEntidad": "CARRERA",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    }
+   ],
+   "entidades": [
+    "plan",
+    "car"
    ]
   },
   {
@@ -747,19 +2179,73 @@
    "x": 1630,
    "y": 520,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
      "nombreEntidad": "PLAN DE PREPARACIÓN",
      "cardinalidad": "1",
-     "obligatoria": true
+     "card": "1",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     },
     {
      "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
      "nombreEntidad": "DÍA \"X\" DEL PLAN",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    },
+    {
+     "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "plan",
+    "dia"
    ]
   },
   {
@@ -768,19 +2254,73 @@
    "x": 1480,
    "y": 745,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
      "nombreEntidad": "PLAN DE PREPARACIÓN",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
      "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "entidadId": "plan",
+     "idEntidad": "plan",
+     "destino": "plan",
+     "a": "plan",
+     "to": "plan",
+     "target": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "plan",
+    "reg"
    ]
   },
   {
@@ -789,19 +2329,73 @@
    "x": 1780,
    "y": 745,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
      "nombreEntidad": "DÍA \"X\" DEL PLAN",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
      "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "dia",
+    "reg"
    ]
   },
   {
@@ -810,19 +2404,73 @@
    "x": 1630,
    "y": 1090,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
      "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     },
     {
      "entidad": "pau",
+     "entidadId": "pau",
+     "idEntidad": "pau",
+     "destino": "pau",
+     "a": "pau",
+     "to": "pau",
+     "target": "pau",
      "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "reg",
+     "entidadId": "reg",
+     "idEntidad": "reg",
+     "destino": "reg",
+     "a": "reg",
+     "to": "reg",
+     "target": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    },
+    {
+     "entidad": "pau",
+     "entidadId": "pau",
+     "idEntidad": "pau",
+     "destino": "pau",
+     "a": "pau",
+     "to": "pau",
+     "target": "pau",
+     "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    }
+   ],
+   "entidades": [
+    "reg",
+    "pau"
    ]
   },
   {
@@ -831,19 +2479,73 @@
    "x": 2070,
    "y": 745,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
      "nombreEntidad": "DÍA \"X\" DEL PLAN",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
      "nombreEntidad": "SESIÓN (ENTRENO)",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "dia",
+    "ses"
    ]
   },
   {
@@ -852,19 +2554,73 @@
    "x": 2210,
    "y": 520,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
      "nombreEntidad": "DÍA \"X\" DEL PLAN",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "chk",
+     "entidadId": "chk",
+     "idEntidad": "chk",
+     "destino": "chk",
+     "a": "chk",
+     "to": "chk",
+     "target": "chk",
      "nombreEntidad": "CHECK-IN DIARIO",
      "cardinalidad": "1",
-     "obligatoria": true
+     "card": "1",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "entidadId": "dia",
+     "idEntidad": "dia",
+     "destino": "dia",
+     "a": "dia",
+     "to": "dia",
+     "target": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "chk",
+     "entidadId": "chk",
+     "idEntidad": "chk",
+     "destino": "chk",
+     "a": "chk",
+     "to": "chk",
+     "target": "chk",
+     "nombreEntidad": "CHECK-IN DIARIO",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "dia",
+    "chk"
    ]
   },
   {
@@ -873,19 +2629,73 @@
    "x": 2790,
    "y": 520,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "chk",
+     "entidadId": "chk",
+     "idEntidad": "chk",
+     "destino": "chk",
+     "a": "chk",
+     "to": "chk",
+     "target": "chk",
      "nombreEntidad": "CHECK-IN DIARIO",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "ale",
+     "entidadId": "ale",
+     "idEntidad": "ale",
+     "destino": "ale",
+     "a": "ale",
+     "to": "ale",
+     "target": "ale",
      "nombreEntidad": "ALERTA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "chk",
+     "entidadId": "chk",
+     "idEntidad": "chk",
+     "destino": "chk",
+     "a": "chk",
+     "to": "chk",
+     "target": "chk",
+     "nombreEntidad": "CHECK-IN DIARIO",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "ale",
+     "entidadId": "ale",
+     "idEntidad": "ale",
+     "destino": "ale",
+     "a": "ale",
+     "to": "ale",
+     "target": "ale",
+     "nombreEntidad": "ALERTA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "chk",
+    "ale"
    ]
   },
   {
@@ -895,34 +2705,118 @@
    "y": 800,
    "atributos": [
     {
+     "id": "r15_a1",
      "nombre": "Clave de apoyo",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "r15_a2",
      "nombre": "Clave alerta",
      "clave": true,
-     "foranea": true
+     "pk": true,
+     "primaria": true,
+     "clavePrimaria": true,
+     "esClave": true,
+     "principal": true,
+     "subrayado": true,
+     "foranea": true,
+     "fk": true,
+     "claveForanea": true,
+     "esForanea": true
     },
     {
+     "id": "r15_a3",
      "nombre": "Fecha",
      "clave": false,
-     "foranea": false
+     "pk": false,
+     "primaria": false,
+     "clavePrimaria": false,
+     "esClave": false,
+     "principal": false,
+     "subrayado": false,
+     "foranea": false,
+     "fk": false,
+     "claveForanea": false,
+     "esForanea": false
+    }
+   ],
+   "conexiones": [
+    {
+     "entidad": "ale",
+     "entidadId": "ale",
+     "idEntidad": "ale",
+     "destino": "ale",
+     "a": "ale",
+     "to": "ale",
+     "target": "ale",
+     "nombreEntidad": "ALERTA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "apo",
+     "entidadId": "apo",
+     "idEntidad": "apo",
+     "destino": "apo",
+     "a": "apo",
+     "to": "apo",
+     "target": "apo",
+     "nombreEntidad": "APOYO",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
    ],
    "participantes": [
     {
      "entidad": "ale",
+     "entidadId": "ale",
+     "idEntidad": "ale",
+     "destino": "ale",
+     "a": "ale",
+     "to": "ale",
+     "target": "ale",
      "nombreEntidad": "ALERTA",
      "cardinalidad": "N",
-     "obligatoria": false
+     "card": "N",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "apo",
+     "entidadId": "apo",
+     "idEntidad": "apo",
+     "destino": "apo",
+     "a": "apo",
+     "to": "apo",
+     "target": "apo",
      "nombreEntidad": "APOYO",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "entidades": [
+    "ale",
+    "apo"
    ]
   },
   {
@@ -931,19 +2825,73 @@
    "x": 2120,
    "y": 1105,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
      "nombreEntidad": "SESIÓN (ENTRENO)",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "fue",
+     "entidadId": "fue",
+     "idEntidad": "fue",
+     "destino": "fue",
+     "a": "fue",
+     "to": "fue",
+     "target": "fue",
      "nombreEntidad": "EJERCICIO DE FUERZA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "fue",
+     "entidadId": "fue",
+     "idEntidad": "fue",
+     "destino": "fue",
+     "a": "fue",
+     "to": "fue",
+     "target": "fue",
+     "nombreEntidad": "EJERCICIO DE FUERZA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "ses",
+    "fue"
    ]
   },
   {
@@ -952,19 +2900,73 @@
    "x": 2350,
    "y": 1105,
    "atributos": [],
-   "participantes": [
+   "conexiones": [
     {
      "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
      "nombreEntidad": "SESIÓN (ENTRENO)",
      "cardinalidad": "1",
-     "obligatoria": false
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
     },
     {
      "entidad": "res",
+     "entidadId": "res",
+     "idEntidad": "res",
+     "destino": "res",
+     "a": "res",
+     "to": "res",
+     "target": "res",
      "nombreEntidad": "ENTRENAMIENTO DE RESISTENCIA",
      "cardinalidad": "N",
-     "obligatoria": true
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
     }
+   ],
+   "participantes": [
+    {
+     "entidad": "ses",
+     "entidadId": "ses",
+     "idEntidad": "ses",
+     "destino": "ses",
+     "a": "ses",
+     "to": "ses",
+     "target": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "1",
+     "card": "1",
+     "obligatoria": false,
+     "obligatorio": false,
+     "total": false
+    },
+    {
+     "entidad": "res",
+     "entidadId": "res",
+     "idEntidad": "res",
+     "destino": "res",
+     "a": "res",
+     "to": "res",
+     "target": "res",
+     "nombreEntidad": "ENTRENAMIENTO DE RESISTENCIA",
+     "cardinalidad": "N",
+     "card": "N",
+     "obligatoria": true,
+     "obligatorio": true,
+     "total": true
+    }
+   ],
+   "entidades": [
+    "ses",
+    "res"
    ]
   }
  ]
