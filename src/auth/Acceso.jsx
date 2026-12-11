@@ -5,17 +5,34 @@ import { Btn, Field, Tabs, useToast } from '../ui/ui'
 
 const Lado = () => (
   <div className="izq">
-    <div className="row"><img src="/km0.svg" alt="" width="46"  /><b style={{ font: "700 26px 'Barlow Condensed'" }}>KM0</b></div>
-    <div>
-      <h1>Cada kilómetro empieza en cero.</h1>
-      <p>Planes, entrenos, nutrición y bienestar del atleta en un solo sitio, para el atleta y para su equipo de profesionales.</p>
+    <div className="izq-top">
+      <div className="row marca-acc"><img src="/km0.svg" alt="" width="40" /><b>KM0</b></div>
+      <h1>Cada kilómetro<br />empieza en <em>cero.</em></h1>
+      <p>Planes, entrenos, nutrición y bienestar del atleta, en un solo sitio y con todo su equipo.</p>
       <figure className="cita">
-        <blockquote>«El talento sin trabajo no es nada, y el trabajo sin talento tampoco.»</blockquote>
-        <figcaption>— Cristiano Ronaldo</figcaption>
+        <span className="comilla" aria-hidden>“</span>
+        <blockquote>El talento sin trabajo no es nada, y el trabajo sin talento tampoco.</blockquote>
+        <figcaption>Cristiano Ronaldo</figcaption>
       </figure>
     </div>
-    <p className="pie small" style={{ opacity: .6 }}>Entrenadores · Psicólogos · Nutricionistas · Atletas</p>
-    <img className="mojon" src="/km0.svg" alt="" />
+    <svg className="paisaje" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax slice" aria-hidden>
+      <defs>
+        <linearGradient id="carretera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".15" /><stop offset="1" stopColor="#fff" stopOpacity=".75" /></linearGradient>
+      </defs>
+      <circle cx="300" cy="178" r="78" fill="#fff" opacity=".45" />
+      <path d="M0 175 Q150 135 300 168 T600 160 V360 H0Z" fill="#efa8c2" opacity=".45" />
+      <path d="M0 200 Q170 172 330 190 T600 186 V360 H0Z" fill="#e58eaf" opacity=".35" />
+      <polygon points="292,178 308,178 470,360 130,360" fill="url(#carretera)" />
+      <path d="M300 186 L300 360" stroke="#d6457c" strokeWidth="5" strokeDasharray="16 16" opacity=".55" />
+      <g transform="translate(418 214)">
+        <ellipse cx="52" cy="140" rx="64" ry="9" fill="#a8325e" opacity=".18" />
+        <path d="M0 138 V52 a52 52 0 0 1 104 0 V138 Z" fill="#fff" />
+        <path d="M0 62 V52 a52 52 0 0 1 104 0 V62 Z" fill="#d6457c" />
+        <rect x="0" y="62" width="104" height="10" fill="#a8325e" />
+        <text x="52" y="100" textAnchor="middle" fontFamily="Barlow Condensed, Inter, sans-serif" fontWeight="700" fontSize="20" fill="#a8325e" letterSpacing="2">KM</text>
+        <text x="52" y="132" textAnchor="middle" fontFamily="Barlow Condensed, Inter, sans-serif" fontWeight="700" fontSize="36" fill="#a8325e">0</text>
+      </g>
+    </svg>
   </div>
 )
 

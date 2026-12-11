@@ -224,7 +224,7 @@ input[type=range] { padding: 0; min-height: 36px; accent-color: var(--naranja) }
 .hero .km { box-shadow: var(--sombra) }
 .auth .izq { background: var(--rosa); color: var(--rosaink) }
 .auth .izq h1 { color: var(--rosaink) }
-.auth .mojon { opacity: .18 }
+
 .modal::backdrop { background: #a8325e40 }
 input, select, textarea { border-color: #e3bfcd }
 .cta { background: #fff; border-color: var(--verde) }
@@ -276,8 +276,25 @@ input[type=range] { accent-color: #d6457c }
 .cc-dia.pasado .n { opacity: .45 }
 .cc-dia.pasado.con { background: color-mix(in srgb, var(--competi) 5%, white) }
 
-/* ───── Frase motivadora de la portada ───── */
-.cita { margin: 26px 0 0; padding: 16px 20px; background: #ffffff8c; border-left: 5px solid #d6457c; border-radius: 0 14px 14px 0; max-width: 460px; position: relative; z-index: 1 }
-.cita blockquote { margin: 0; font: 600 clamp(19px, 2vw, 23px)/1.3 'Barlow Condensed', Inter, sans-serif; color: var(--rosaink) }
-.cita figcaption { margin-top: 8px; font-size: 14px; font-weight: 600; color: var(--verde) }
-@media (max-width: 800px) { .cita { margin-top: 16px; padding: 12px 14px } }
+/* ───── Portada ───── */
+.auth .izq { background: linear-gradient(170deg, #fdeef4 0%, #f9d6e3 55%, #f3bfd2 100%); padding: 44px 48px 0; justify-content: flex-start; gap: 0 }
+.izq-top { position: relative; z-index: 1; max-width: 520px }
+.marca-acc { gap: 10px; margin-bottom: clamp(28px, 6vh, 64px) }
+.marca-acc b { font: 700 26px 'Barlow Condensed', sans-serif; letter-spacing: .02em }
+.auth .izq h1 { font-size: clamp(44px, 5.4vw, 72px); line-height: .98; letter-spacing: -.01em }
+.auth .izq h1 em { font-style: normal; color: #d6457c }
+.auth .izq p { font-size: 17px; margin: 16px 0 0; opacity: .8; max-width: 400px }
+.cita { margin: 28px 0 0; padding: 0 0 0 4px; position: relative }
+.cita .comilla { position: absolute; left: -6px; top: -26px; font: 700 84px/1 'Barlow Condensed', Georgia, serif; color: #d6457c; opacity: .35 }
+.cita blockquote { margin: 0; padding-left: 26px; font: 600 clamp(20px, 2vw, 24px)/1.25 'Barlow Condensed', Inter, sans-serif; color: var(--rosaink); max-width: 420px }
+.cita figcaption { margin-top: 8px; padding-left: 26px; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: #a8325e }
+.cita figcaption::before { content: ""; display: inline-block; width: 22px; height: 2px; background: #d6457c; vertical-align: middle; margin-right: 8px }
+.paisaje { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 44%; min-height: 220px }
+@media (max-height: 760px) { .paisaje { height: 36% } }
+@media (max-width: 800px) {
+  .auth .izq { padding: 24px 22px 150px }
+  .marca-acc { margin-bottom: 18px }
+  .auth .izq h1 { font-size: 40px }
+  .paisaje { height: 150px; min-height: 0 }
+  .cita { margin-top: 22px }
+}
