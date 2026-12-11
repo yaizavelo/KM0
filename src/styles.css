@@ -315,3 +315,21 @@ input[type=range] { accent-color: #d6457c }
   .izq-txt p { display: none }
   .perfil-km { font-size: 10px }
 }
+
+/* ───── Portada con foto ───── */
+.auth .izq.foto { background: #3a1626; justify-content: space-between; padding: 40px 48px 22px; color: #fff; position: relative; overflow: hidden }
+.foto-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 35%; filter: grayscale(1) contrast(1.08) }
+.foto-velo { position: absolute; inset: 0; background: linear-gradient(180deg, #a8325ecc 0%, #d6457c66 38%, #3a1626e6 100%); mix-blend-mode: multiply }
+.foto-velo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, #2a0f1bcc 100%) }
+.izq.foto > :not(.foto-bg):not(.foto-velo) { position: relative; z-index: 1 }
+.izq.foto .marca-acc b { color: #fff }
+.izq.foto .marca-acc img { background: #fff; border-radius: 8px; padding: 3px }
+.izq.foto .izq-txt h1 { color: #fff; font-size: clamp(44px, 5.2vw, 76px); max-width: 560px; text-shadow: 0 2px 24px #2a0f1b66 }
+.izq.foto .izq-txt p { color: #ffe3ee; font-size: 17px }
+.izq.foto .izq-txt { margin-top: auto; margin-bottom: 18px }
+.credito { font-size: 11px; color: #ffffffa6; letter-spacing: .02em }
+@media (max-width: 800px) {
+  .auth .izq.foto { min-height: 340px; padding: 20px 20px 12px }
+  .izq.foto .izq-txt h1 { font-size: 40px }
+  .izq.foto .izq-txt p { display: block; font-size: 15px }
+}

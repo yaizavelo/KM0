@@ -3,31 +3,16 @@ import { LogIn, UserPlus, KeyRound, MailCheck } from 'lucide-react'
 import { sb, msgError } from '../lib/supabase'
 import { Btn, Field, Tabs, useToast } from '../ui/ui'
 
-// Perfil de altimetría de un maratón (puntos x, y)
-const PERFIL = [[0, 62], [40, 58], [80, 64], [120, 50], [160, 54], [200, 36], [240, 42], [280, 30], [320, 44], [360, 40], [400, 52], [440, 46], [480, 58], [520, 54], [560, 60], [600, 56]]
-const linea = PERFIL.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ')
-
 const Lado = () => (
-  <div className="izq">
+  <div className="izq foto">
+    <img className="foto-bg" src="/portada.jpg" alt="" />
+    <div className="foto-velo" />
     <div className="row marca-acc"><img src="/km0.svg" alt="" width="36" /><b>KM0</b></div>
-
-    <div className="dorsal" aria-hidden>
-      <i className="pin a" /><i className="pin b" /><i className="pin c" /><i className="pin d" />
-      <div className="d-top"><span>Temporada 26/27</span><span>Salida · 00:00</span></div>
-      <div className="d-num"><small>KM</small>0</div>
-      <div className="d-pie"><span>Plan · Check-in · Nutrición</span><span className="chip-cod" /></div>
-    </div>
-
     <div className="izq-txt">
       <h1>Cada kilómetro empieza en cero</h1>
       <p>Planes, entrenos, nutrición y bienestar del atleta, en un solo sitio y con todo su equipo.</p>
     </div>
-
-    <svg className="perfil" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden>
-      <path d={`${linea} L600 90 L0 90 Z`} fill="#a8325e" opacity=".08" />
-      <path d={linea} fill="none" stroke="#a8325e" strokeWidth="2" vectorEffect="non-scaling-stroke" />
-    </svg>
-    <div className="perfil-km" aria-hidden><span>0</span><span>10</span><span>21</span><span>30</span><span>42,2 km</span></div>
+    <small className="credito">Foto: Grete Waitz, Maratón de Nueva York · uso educativo</small>
   </div>
 )
 
