@@ -19,7 +19,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "crib_a2",
@@ -34,7 +48,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "crib_a3",
@@ -49,7 +77,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "crib_a4",
@@ -64,7 +106,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "crib_a5",
@@ -79,7 +135,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "crib_a6",
@@ -94,7 +164,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "crib_a7",
@@ -109,13 +193,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave cribado"
    ],
    "clavePrimaria": [
+    "Clave cribado"
+   ],
+   "claves": [
+    "Clave cribado"
+   ],
+   "pk": [
+    "Clave cribado"
+   ],
+   "primaryKey": [
+    "Clave cribado"
+   ],
+   "claveIds": [
+    "crib_a3"
+   ],
+   "pkIds": [
+    "crib_a3"
+   ],
+   "identificador": [
     "Clave cribado"
    ]
   },
@@ -138,7 +254,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "atl_a2",
@@ -153,7 +283,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "atl_a3",
@@ -168,7 +312,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a4",
@@ -183,7 +341,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a5",
@@ -198,7 +370,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a6",
@@ -213,7 +399,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a7",
@@ -228,7 +428,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a8",
@@ -243,7 +457,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "atl_a9",
@@ -258,13 +486,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "DNI atleta"
    ],
    "clavePrimaria": [
+    "DNI atleta"
+   ],
+   "claves": [
+    "DNI atleta"
+   ],
+   "pk": [
+    "DNI atleta"
+   ],
+   "primaryKey": [
+    "DNI atleta"
+   ],
+   "claveIds": [
+    "atl_a1"
+   ],
+   "pkIds": [
+    "atl_a1"
+   ],
+   "identificador": [
     "DNI atleta"
    ]
   },
@@ -287,7 +547,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "prof_a2",
@@ -302,7 +576,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "prof_a3",
@@ -317,7 +605,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "prof_a4",
@@ -332,13 +634,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "DNI profesional"
    ],
    "clavePrimaria": [
+    "DNI profesional"
+   ],
+   "claves": [
+    "DNI profesional"
+   ],
+   "pk": [
+    "DNI profesional"
+   ],
+   "primaryKey": [
+    "DNI profesional"
+   ],
+   "claveIds": [
+    "prof_a1"
+   ],
+   "pkIds": [
+    "prof_a1"
+   ],
+   "identificador": [
     "DNI profesional"
    ]
   },
@@ -361,7 +695,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "car_a2",
@@ -376,7 +724,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "car_a3",
@@ -391,7 +753,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "car_a4",
@@ -406,7 +782,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "car_a5",
@@ -421,7 +811,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
@@ -429,6 +833,30 @@
     "Fecha de la carrera"
    ],
    "clavePrimaria": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
+   ],
+   "claves": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
+   ],
+   "pk": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
+   ],
+   "primaryKey": [
+    "Nombre de la carrera",
+    "Fecha de la carrera"
+   ],
+   "claveIds": [
+    "car_a1",
+    "car_a2"
+   ],
+   "pkIds": [
+    "car_a1",
+    "car_a2"
+   ],
+   "identificador": [
     "Nombre de la carrera",
     "Fecha de la carrera"
    ]
@@ -452,7 +880,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "plan_a2",
@@ -467,7 +909,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "plan_a3",
@@ -482,7 +938,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "plan_a4",
@@ -497,7 +967,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "plan_a5",
@@ -512,7 +996,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "plan_a6",
@@ -527,7 +1025,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "plan_a7",
@@ -542,7 +1054,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "plan_a8",
@@ -557,7 +1083,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "plan_a9",
@@ -572,13 +1112,45 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave del plan"
    ],
    "clavePrimaria": [
+    "Clave del plan"
+   ],
+   "claves": [
+    "Clave del plan"
+   ],
+   "pk": [
+    "Clave del plan"
+   ],
+   "primaryKey": [
+    "Clave del plan"
+   ],
+   "claveIds": [
+    "plan_a4"
+   ],
+   "pkIds": [
+    "plan_a4"
+   ],
+   "identificador": [
     "Clave del plan"
    ]
   },
@@ -601,7 +1173,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "dia_a2",
@@ -616,7 +1202,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "dia_a3",
@@ -631,7 +1231,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "dia_a4",
@@ -646,7 +1260,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "dia_a5",
@@ -661,13 +1289,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave del plan"
    ],
    "clavePrimaria": [
+    "Clave del plan"
+   ],
+   "claves": [
+    "Clave del plan"
+   ],
+   "pk": [
+    "Clave del plan"
+   ],
+   "primaryKey": [
+    "Clave del plan"
+   ],
+   "claveIds": [
+    "dia_a3"
+   ],
+   "pkIds": [
+    "dia_a3"
+   ],
+   "identificador": [
     "Clave del plan"
    ]
   },
@@ -690,7 +1350,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "reg_a2",
@@ -705,7 +1379,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "reg_a3",
@@ -720,7 +1408,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "reg_a4",
@@ -735,7 +1437,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "reg_a5",
@@ -750,7 +1466,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     }
    ],
    "clave": [
@@ -758,6 +1488,30 @@
     "Hora del registro"
    ],
    "clavePrimaria": [
+    "Fecha del registro",
+    "Hora del registro"
+   ],
+   "claves": [
+    "Fecha del registro",
+    "Hora del registro"
+   ],
+   "pk": [
+    "Fecha del registro",
+    "Hora del registro"
+   ],
+   "primaryKey": [
+    "Fecha del registro",
+    "Hora del registro"
+   ],
+   "claveIds": [
+    "reg_a2",
+    "reg_a3"
+   ],
+   "pkIds": [
+    "reg_a2",
+    "reg_a3"
+   ],
+   "identificador": [
     "Fecha del registro",
     "Hora del registro"
    ]
@@ -781,7 +1535,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "pau_a2",
@@ -796,7 +1564,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "pau_a3",
@@ -811,7 +1593,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "pau_a4",
@@ -826,7 +1622,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "pau_a5",
@@ -841,7 +1651,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "pau_a6",
@@ -856,7 +1680,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "pau_a7",
@@ -871,7 +1709,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "pau_a8",
@@ -886,7 +1738,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "pau_a9",
@@ -901,13 +1767,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave del plan"
    ],
    "clavePrimaria": [
+    "Clave del plan"
+   ],
+   "claves": [
+    "Clave del plan"
+   ],
+   "pk": [
+    "Clave del plan"
+   ],
+   "primaryKey": [
+    "Clave del plan"
+   ],
+   "claveIds": [
+    "pau_a4"
+   ],
+   "pkIds": [
+    "pau_a4"
+   ],
+   "identificador": [
     "Clave del plan"
    ]
   },
@@ -930,7 +1828,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "ses_a2",
@@ -945,7 +1857,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "ses_a3",
@@ -960,7 +1886,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "ses_a4",
@@ -975,7 +1915,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ses_a5",
@@ -990,7 +1944,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ses_a6",
@@ -1005,7 +1973,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ses_a7",
@@ -1020,13 +2002,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave de la sesión"
    ],
    "clavePrimaria": [
+    "Clave de la sesión"
+   ],
+   "claves": [
+    "Clave de la sesión"
+   ],
+   "pk": [
+    "Clave de la sesión"
+   ],
+   "primaryKey": [
+    "Clave de la sesión"
+   ],
+   "claveIds": [
+    "ses_a2"
+   ],
+   "pkIds": [
+    "ses_a2"
+   ],
+   "identificador": [
     "Clave de la sesión"
    ]
   },
@@ -1049,7 +2063,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "fue_a2",
@@ -1064,7 +2092,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "fue_a3",
@@ -1079,7 +2121,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "fue_a4",
@@ -1094,7 +2150,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "fue_a5",
@@ -1109,7 +2179,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "fue_a6",
@@ -1124,7 +2208,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "fue_a7",
@@ -1139,7 +2237,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "fue_a8",
@@ -1154,13 +2266,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave de la sesión"
    ],
    "clavePrimaria": [
+    "Clave de la sesión"
+   ],
+   "claves": [
+    "Clave de la sesión"
+   ],
+   "pk": [
+    "Clave de la sesión"
+   ],
+   "primaryKey": [
+    "Clave de la sesión"
+   ],
+   "claveIds": [
+    "fue_a1"
+   ],
+   "pkIds": [
+    "fue_a1"
+   ],
+   "identificador": [
     "Clave de la sesión"
    ]
   },
@@ -1183,7 +2327,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "res_a2",
@@ -1198,7 +2356,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "res_a3",
@@ -1213,7 +2385,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "res_a4",
@@ -1228,7 +2414,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "res_a5",
@@ -1243,13 +2443,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave de la sesión"
    ],
    "clavePrimaria": [
+    "Clave de la sesión"
+   ],
+   "claves": [
+    "Clave de la sesión"
+   ],
+   "pk": [
+    "Clave de la sesión"
+   ],
+   "primaryKey": [
+    "Clave de la sesión"
+   ],
+   "claveIds": [
+    "res_a1"
+   ],
+   "pkIds": [
+    "res_a1"
+   ],
+   "identificador": [
     "Clave de la sesión"
    ]
   },
@@ -1272,7 +2504,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "chk_a2",
@@ -1287,7 +2533,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "chk_a3",
@@ -1302,7 +2562,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "chk_a4",
@@ -1317,7 +2591,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "chk_a5",
@@ -1332,7 +2620,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "chk_a6",
@@ -1347,7 +2649,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "chk_a7",
@@ -1362,7 +2678,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "chk_a8",
@@ -1377,7 +2707,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "chk_a9",
@@ -1392,7 +2736,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     }
    ],
    "clave": [
@@ -1401,6 +2759,36 @@
     "Clave del plan"
    ],
    "clavePrimaria": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
+   ],
+   "claves": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
+   ],
+   "pk": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
+   ],
+   "primaryKey": [
+    "Fecha del check-in",
+    "Hora del check-in",
+    "Clave del plan"
+   ],
+   "claveIds": [
+    "chk_a2",
+    "chk_a3",
+    "chk_a9"
+   ],
+   "pkIds": [
+    "chk_a2",
+    "chk_a3",
+    "chk_a9"
+   ],
+   "identificador": [
     "Fecha del check-in",
     "Hora del check-in",
     "Clave del plan"
@@ -1425,7 +2813,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "ale_a2",
@@ -1440,7 +2842,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ale_a3",
@@ -1455,7 +2871,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ale_a4",
@@ -1470,7 +2900,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ale_a5",
@@ -1485,7 +2929,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "ale_a6",
@@ -1500,7 +2958,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ale_a7",
@@ -1515,7 +2987,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "ale_a8",
@@ -1530,7 +3016,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "ale_a9",
@@ -1545,7 +3045,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "ale_a10",
@@ -1560,7 +3074,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     }
    ],
    "clave": [
@@ -1568,6 +3096,30 @@
     "Clave alerta"
    ],
    "clavePrimaria": [
+    "DNI atleta",
+    "Clave alerta"
+   ],
+   "claves": [
+    "DNI atleta",
+    "Clave alerta"
+   ],
+   "pk": [
+    "DNI atleta",
+    "Clave alerta"
+   ],
+   "primaryKey": [
+    "DNI atleta",
+    "Clave alerta"
+   ],
+   "claveIds": [
+    "ale_a1",
+    "ale_a5"
+   ],
+   "pkIds": [
+    "ale_a1",
+    "ale_a5"
+   ],
+   "identificador": [
     "DNI atleta",
     "Clave alerta"
    ]
@@ -1591,7 +3143,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "foranea",
+     "rol": "normal"
     },
     {
      "id": "apo_a2",
@@ -1606,7 +3172,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "apo_a3",
@@ -1621,7 +3201,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     },
     {
      "id": "apo_a4",
@@ -1636,13 +3230,45 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "clave": [
     "Clave de apoyo"
    ],
    "clavePrimaria": [
+    "Clave de apoyo"
+   ],
+   "claves": [
+    "Clave de apoyo"
+   ],
+   "pk": [
+    "Clave de apoyo"
+   ],
+   "primaryKey": [
+    "Clave de apoyo"
+   ],
+   "claveIds": [
+    "apo_a2"
+   ],
+   "pkIds": [
+    "apo_a2"
+   ],
+   "identificador": [
     "Clave de apoyo"
    ]
   }
@@ -2717,7 +4343,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "r15_a2",
@@ -2732,7 +4372,21 @@
      "foranea": true,
      "fk": true,
      "claveForanea": true,
-     "esForanea": true
+     "esForanea": true,
+     "key": true,
+     "isKey": true,
+     "primary": true,
+     "isPrimary": true,
+     "primaryKey": true,
+     "esPK": true,
+     "esPk": true,
+     "identificador": true,
+     "esIdentificador": true,
+     "underline": true,
+     "pkey": true,
+     "kind": "pk",
+     "tipo": "clave",
+     "rol": "clave"
     },
     {
      "id": "r15_a3",
@@ -2747,7 +4401,21 @@
      "foranea": false,
      "fk": false,
      "claveForanea": false,
-     "esForanea": false
+     "esForanea": false,
+     "key": false,
+     "isKey": false,
+     "primary": false,
+     "isPrimary": false,
+     "primaryKey": false,
+     "esPK": false,
+     "esPk": false,
+     "identificador": false,
+     "esIdentificador": false,
+     "underline": false,
+     "pkey": false,
+     "kind": "normal",
+     "tipo": "normal",
+     "rol": "normal"
     }
    ],
    "conexiones": [
