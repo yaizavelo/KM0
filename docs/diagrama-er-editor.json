@@ -1,0 +1,971 @@
+{
+ "entidades": [
+  {
+   "id": "crib",
+   "nombre": "CRIBADO TCA/ENCUESTA",
+   "x": 220,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "DNI profesional",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Clave cribado",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Fecha realización",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Nombre cuestionario",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Resultado",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Observaciones",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "atl",
+   "nombre": "ATLETA",
+   "x": 780,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "DNI profesional",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Nombre",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Fecha de nacimiento",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Sexo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Altura",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Peso",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Deporte",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Contacto (email, teléfono...)",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "prof",
+   "nombre": "PROFESIONAL",
+   "x": 780,
+   "y": 910,
+   "atributos": [
+    {
+     "nombre": "DNI profesional",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Nombre",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Especialidad (entrenador, psicólogo, nutricionista)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Contacto (email, teléfono...)",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "nombre": "CARRERA",
+   "x": 1340,
+   "y": 170,
+   "atributos": [
+    {
+     "nombre": "Nombre de la carrera",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Fecha de la carrera",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Distancia de la carrera",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Lugar de la carrera",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Tipo de carrera (asfalto, trail...)",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "nombre": "PLAN DE PREPARACIÓN",
+   "x": 1340,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "DNI profesional",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha de inicio",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Fecha de fin",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Objetivo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Descripción objetivo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Nombre de la carrera",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha de la carrera",
+     "clave": false,
+     "foranea": true
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "nombre": "DÍA \"X\" DEL PLAN",
+   "x": 1920,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Tipo de día (carga, descanso...)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Observaciones",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "nombre": "REGISTRO DE LA PAUTA NUTRICIONAL",
+   "x": 1740,
+   "y": 900,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha del registro",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Hora del registro",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Kcal",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": false,
+     "foranea": true
+    }
+   ]
+  },
+  {
+   "id": "pau",
+   "nombre": "PAUTA NUTRICIONAL (DIARIA)",
+   "x": 1630,
+   "y": 1300,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "DNI profesional",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha de la pauta",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Kcal",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Macronutrientes (proteínas...)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Hidratación (litros)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Suplementación",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Observaciones",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "ses",
+   "nombre": "SESIÓN (ENTRENO)",
+   "x": 2250,
+   "y": 910,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Clave de la sesión",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Hora de inicio",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Hora de finalización",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Tipo (fuerza/ resistencia)",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "fue",
+   "nombre": "EJERCICIO DE FUERZA",
+   "x": 2020,
+   "y": 1320,
+   "atributos": [
+    {
+     "nombre": "Clave de la sesión",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Nombre del ejercicio",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Series",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Repeticiones",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Carga (kg)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Descanso entre series (minutos)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "RIR",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "res",
+   "nombre": "ENTRENAMIENTO DE RESISTENCIA",
+   "x": 2480,
+   "y": 1320,
+   "atributos": [
+    {
+     "nombre": "Clave de la sesión",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Zonas de frecuencia cardiaca",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Modalidad (carrera/bici...)",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Distancia (km)",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  },
+  {
+   "id": "chk",
+   "nombre": "CHECK-IN DIARIO",
+   "x": 2500,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha del check-in",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Hora del check-in",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Horas de sueño",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Nivel de dolor muscular",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Estado de ánimo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Frecuencia cardiaca en reposo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Comentarios/Observaciones",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": true,
+     "foranea": true
+    }
+   ]
+  },
+  {
+   "id": "ale",
+   "nombre": "ALERTA",
+   "x": 3080,
+   "y": 520,
+   "atributos": [
+    {
+     "nombre": "DNI atleta",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha de la alerta",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Hora de alerta",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Tipo de alerta",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Clave alerta",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Nivel de gravedad",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Descripción",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Fecha del check-in",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Hora del check-in",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Clave del plan",
+     "clave": false,
+     "foranea": true
+    }
+   ]
+  },
+  {
+   "id": "apo",
+   "nombre": "APOYO",
+   "x": 3080,
+   "y": 1000,
+   "atributos": [
+    {
+     "nombre": "ID profesional",
+     "clave": false,
+     "foranea": true
+    },
+    {
+     "nombre": "Clave de apoyo",
+     "clave": true,
+     "foranea": false
+    },
+    {
+     "nombre": "Tipo de apoyo",
+     "clave": false,
+     "foranea": false
+    },
+    {
+     "nombre": "Descripción",
+     "clave": false,
+     "foranea": false
+    }
+   ]
+  }
+ ],
+ "correspondencias": [
+  {
+   "id": "r5",
+   "nombre": "responde",
+   "x": 500,
+   "y": 520,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "crib",
+     "nombreEntidad": "CRIBADO TCA/ENCUESTA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "nombre": "revisa",
+   "x": 220,
+   "y": 910,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "crib",
+     "nombreEntidad": "CRIBADO TCA/ENCUESTA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "nombre": "supervisa",
+   "x": 780,
+   "y": 745,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "nombre": "sigue",
+   "x": 1060,
+   "y": 520,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "atl",
+     "nombreEntidad": "ATLETA",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "nombre": "prescribe",
+   "x": 1060,
+   "y": 745,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "nombre": "diseña",
+   "x": 780,
+   "y": 1300,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "prof",
+     "nombreEntidad": "PROFESIONAL",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "pau",
+     "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "nombre": "prepara",
+   "x": 1340,
+   "y": 325,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "N",
+     "obligatoria": true
+    },
+    {
+     "entidad": "car",
+     "nombreEntidad": "CARRERA",
+     "cardinalidad": "1",
+     "obligatoria": false
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "nombre": "se divide en",
+   "x": 1630,
+   "y": 520,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "1",
+     "obligatoria": true
+    },
+    {
+     "entidad": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "nombre": "rige",
+   "x": 1480,
+   "y": 745,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "plan",
+     "nombreEntidad": "PLAN DE PREPARACIÓN",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "nombre": "se anota",
+   "x": 1780,
+   "y": 745,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "nombre": "se archiva en",
+   "x": 1630,
+   "y": 1090,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "reg",
+     "nombreEntidad": "REGISTRO DE LA PAUTA NUTRICIONAL",
+     "cardinalidad": "N",
+     "obligatoria": true
+    },
+    {
+     "entidad": "pau",
+     "nombreEntidad": "PAUTA NUTRICIONAL (DIARIA)",
+     "cardinalidad": "1",
+     "obligatoria": false
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "nombre": "incluye",
+   "x": 2070,
+   "y": 745,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "nombre": "tiene",
+   "x": 2210,
+   "y": 520,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "dia",
+     "nombreEntidad": "DÍA \"X\" DEL PLAN",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "chk",
+     "nombreEntidad": "CHECK-IN DIARIO",
+     "cardinalidad": "1",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "nombre": "genera",
+   "x": 2790,
+   "y": 520,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "chk",
+     "nombreEntidad": "CHECK-IN DIARIO",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "ale",
+     "nombreEntidad": "ALERTA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "nombre": "activa",
+   "x": 3080,
+   "y": 800,
+   "atributos": [
+    {
+     "nombre": "Clave de apoyo",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Clave alerta",
+     "clave": true,
+     "foranea": true
+    },
+    {
+     "nombre": "Fecha",
+     "clave": false,
+     "foranea": false
+    }
+   ],
+   "participantes": [
+    {
+     "entidad": "ale",
+     "nombreEntidad": "ALERTA",
+     "cardinalidad": "N",
+     "obligatoria": false
+    },
+    {
+     "entidad": "apo",
+     "nombreEntidad": "APOYO",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "nombre": "abarca",
+   "x": 2120,
+   "y": 1105,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "fue",
+     "nombreEntidad": "EJERCICIO DE FUERZA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "nombre": "comprende",
+   "x": 2350,
+   "y": 1105,
+   "atributos": [],
+   "participantes": [
+    {
+     "entidad": "ses",
+     "nombreEntidad": "SESIÓN (ENTRENO)",
+     "cardinalidad": "1",
+     "obligatoria": false
+    },
+    {
+     "entidad": "res",
+     "nombreEntidad": "ENTRENAMIENTO DE RESISTENCIA",
+     "cardinalidad": "N",
+     "obligatoria": true
+    }
+   ]
+  }
+ ]
+}
