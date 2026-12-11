@@ -203,3 +203,37 @@ input[type=range] { padding: 0; min-height: 36px; accent-color: var(--naranja) }
 .lista li { flex-wrap: wrap }
 .lista li > .grow { flex: 1 1 220px }
 .lista li > .acts { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end }
+
+/* ───── Tema rosa claro ───── */
+:root {
+  --verde: #a8325e; --verde2: #8e2550; --verdeclaro: #fbe3ec;
+  --bg: #fdf1f5; --ink: #3a1626; --mute: #7a5a68; --linea: #f1d4df;
+  --rosa: #f9dce7; --rosaink: #4a1a2c;
+  --sombra: 0 1px 2px #a8325e14, 0 4px 14px #a8325e0d;
+}
+.side { background: var(--rosa); color: var(--rosaink); border-right: 1px solid var(--linea) }
+.nav { color: #6b3a4f }
+.nav:hover { background: #ffffff80; color: var(--rosaink) }
+.nav.on { background: #fff; color: var(--verde); box-shadow: var(--sombra) }
+.side .yo { border-top-color: #e9bccd }
+.side .yo button { border-color: #d9a3b8; color: var(--rosaink) }
+.marca img { background: none; padding: 0 }
+.hero { background: var(--rosa); color: var(--rosaink) }
+.hero h1 { color: var(--rosaink) }
+.hero::after { border-color: #ffffff70 }
+.hero .km { box-shadow: var(--sombra) }
+.auth .izq { background: var(--rosa); color: var(--rosaink) }
+.auth .izq h1 { color: var(--rosaink) }
+.auth .mojon { opacity: .18 }
+.modal::backdrop { background: #a8325e40 }
+input, select, textarea { border-color: #e3bfcd }
+.cta { background: #fff; border-color: var(--verde) }
+.cta svg { color: var(--verde) }
+.toast { background: var(--verde) }
+.btn.acc { background: #d6457c }
+.tabs button.on { border-color: #d6457c }
+.dia.hoy { outline-color: #d6457c }
+input[type=range] { accent-color: #d6457c }
+@media (max-width: 860px) { .bottom button.on::before { background: #d6457c } }
+.hero .km { border-top-color: #d6457c }
+:focus-visible { outline-color: #d6457c }
