@@ -20,7 +20,9 @@ export function msgError(e) {
   if (/Email not confirmed/.test(m)) return 'Confirma tu email: revisa tu bandeja de entrada.'
   if (/User already registered/.test(m)) return 'Ya hay una cuenta con este email. Inicia sesión.'
   if (/Password should be at least/.test(m)) return 'La contraseña debe tener al menos 6 caracteres.'
-  if (/rate limit/i.test(m)) return 'Demasiados intentos. Espera unos minutos y vuelve a probar.'
+  if (code === 'over_email_send_rate_limit' || /email rate limit/i.test(m)) return 'No se ha podido enviar el email de confirmación: Supabase solo permite unos pocos correos por hora. Prueba más tarde o pide al equipo que desactive «Confirm email» en Supabase.'
+  if (/you can only request this after/i.test(m)) return 'Has pulsado varias veces seguidas. Espera un minuto y vuelve a intentarlo (solo una vez).'
+  if (/rate limit/i.test(m)) return 'Demasiados intentos seguidos. Espera unos minutos y vuelve a probar.'
   if (/Failed to fetch|NetworkError/.test(m)) return 'Sin conexión. Comprueba tu internet.'
   return m
 }
