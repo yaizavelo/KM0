@@ -325,7 +325,7 @@ export function FormPauta({ clavePlan, fecha, finPlan, inicial, profesionales, y
 
 // ───── APOYO (siempre activado por una alerta) ─────
 export function FormApoyo({ alerta, onGuardado, onCerrar }) {
-  const sugerido = { 'ánimo': 'psicologico', dolor: 'entrenamiento', 'sueño': 'psicologico', 'frecuencia cardiaca': 'medico' }[alerta.tipo_alerta] || 'otro'
+  const sugerido = { 'ánimo': 'psicologico', dolor: 'entrenamiento', 'sueño': 'psicologico', 'frecuencia cardiaca': 'medico', cribado: 'psicologico' }[alerta.tipo_alerta] || 'otro'
   const [v, set] = useForm({ tipo: sugerido, descripcion: '' })
   const [run, ocupado] = useAccion()
   const enviar = async (e) => {

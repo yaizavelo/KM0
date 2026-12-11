@@ -1,4 +1,4 @@
-import { Users, BellRing, ClipboardCheck, Dumbbell, Flag, CheckCircle2, CircleDashed, ChevronRight } from 'lucide-react'
+import { Users, BellRing, ClipboardCheck, Dumbbell, Flag, CheckCircle2, CircleDashed, ChevronRight, FileHeart } from 'lucide-react'
 import { sb, q } from '../lib/supabase'
 import { ir } from '../lib/ruta'
 import { hoy, fLarga, fMedia, diasEntre } from '../lib/fechas'
@@ -10,16 +10,17 @@ import CalendarioCarreras from './CalendarioCarreras'
 export default function Inicio({ yo, onCambio }) {
   const h = hoy()
   const c = useCarga(async () => {
-    const [atletas, diasHoy, checkins, sesiones, carreras, planes, alertas] = await Promise.all([
+    const [atletas, diasHoy, checkins, sesiones, carreras, planes, porRevisar, alertas] = await Promise.all([
       q(sb.from('atleta').select('dni_atleta,nombre,deporte').order('nombre')),
       q(sb.from('dia_plan').select('dni_atleta,tipo_dia,clave_plan').eq('fecha', h)),
       q(sb.from('checkin').select('*').eq('fecha_checkin', h)),
       q(sb.from('sesion').select('clave_sesion,tipo,completada,dni_atleta').eq('fecha', h)),
       q(sb.from('carrera').select('*').order('fecha_carrera')),
       q(sb.from('plan_preparacion').select('dni_atleta,nombre_carrera,fecha_carrera')),
+      q(sb.from('cribado').select('clave_cribado,dni_atleta,nombre_cuestionario,fecha_realizacion,puntuacion').eq('estado', 'completado').order('completado_en')),
       cargarAlertas((x) => x.eq('estado', 'pendiente')),
     ])
-    return { atletas, diasHoy, checkins, sesiones, carreras, planes, alertas }
+    return { atletas, diasHoy, checkins, sesiones, carreras, planes, porRevisar, alertas }
   }, [])
   const cambio = () => { c.recargar(); onCambio() }
   const d = c.data
@@ -69,6 +70,19 @@ export default function Inicio({ yo, onCambio }) {
                 )}
               </Card>
             </div>
+
+            {d.porRevisar.length > 0 && (
+              <Card>
+                <header><h3>Encuestas por revisar</h3></header>
+                <ul className="lista">{d.porRevisar.map((x) => (
+                  <li key={x.clave_cribado} style={{ cursor: 'pointer' }} onClick={() => ir(`atleta/${encodeURIComponent(x.dni_atleta)}`)}>
+                    <FileHeart color="var(--naranja)" />
+                    <div className="grow"><b>{nombre(x.dni_atleta)}</b> ha respondido «{x.nombre_cuestionario}»<br /><small className="mute">{fMedia(x.fecha_realizacion)}{x.puntuacion != null ? ` · ${x.puntuacion} puntos` : ''} · ábrelo en la pestaña Cribados</small></div>
+                    <ChevronRight size={18} color="var(--mute)" />
+                  </li>
+                ))}</ul>
+              </Card>
+            )}
 
             <Card>
               <header><h3>Calendario de carreras</h3><Btn v="ghost" onClick={() => ir('carreras')}>Gestionar <ChevronRight size={16} /></Btn></header>

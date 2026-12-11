@@ -5,9 +5,11 @@ import { ir } from '../lib/ruta'
 import { hoy, fMedia, fCorta, edad, diasEntre, hora } from '../lib/fechas'
 import { ESPECIALIDADES, SEXOS, ANIMO } from '../lib/catalogos'
 import { Badge, Barra, Btn, Card, Confirmar, Empty, Estado, Linea, Tabs, useAccion, useCarga } from '../ui/ui'
-import { FormAtleta, FormPlan, FormCribado } from './formularios'
+import { FormAtleta, FormPlan } from './formularios'
 import { AlertaItem, cargarAlertas } from './Alertas'
 import { iniciales } from './Atletas'
+import CribadosAtleta from './Cribados'
+import { MensajeAtleta } from '../ui/Motivacion'
 
 export default function FichaAtleta({ dni, yo, onCambio }) {
   const [tab, setTab] = useState('resumen')
@@ -68,6 +70,7 @@ export default function FichaAtleta({ dni, yo, onCambio }) {
 
             {tab === 'resumen' && (
               <div className="grid g2">
+                <div style={{ gridColumn: '1 / -1' }}><MensajeAtleta atleta={a} yo={yo} pros={d.pros} /></div>
                 <Card>
                   <header><h3>Plan activo</h3></header>
                   {activo ? (() => {
@@ -152,22 +155,7 @@ export default function FichaAtleta({ dni, yo, onCambio }) {
               </Card>
             )}
 
-            {tab === 'cribados' && (
-              <Card>
-                <header><h3>Cribados TCA y encuestas</h3><Btn icon={Plus} onClick={() => setModal('cribado')}>Nuevo cribado</Btn></header>
-                <p className="aviso" style={{ marginTop: 0 }}>Información sensible: solo la ven los profesionales, nunca el atleta.</p>
-                {!d.cribados.length ? <Empty icon={FileHeart} titulo="Sin cribados" /> : (
-                  <ul className="lista">{d.cribados.map((x) => (
-                    <li key={x.clave_cribado}>
-                      <div className="grow"><b>{x.nombre_cuestionario}</b> · {x.resultado}<br />
-                        <small className="mute">{fMedia(x.fecha_realizacion)} · revisado por {pro(x.dni_profesional)?.nombre}{x.observaciones ? ` · ${x.observaciones}` : ''}</small></div>
-                      <button className="icon" aria-label="Editar cribado" onClick={() => setModal({ cribado: x })}><Pencil size={18} /></button>
-                      <button className="icon" aria-label="Eliminar cribado" onClick={() => setModal({ borrarCribado: x })}><Trash2 size={18} /></button>
-                    </li>
-                  ))}</ul>
-                )}
-              </Card>
-            )}
+            {tab === 'cribados' && <CribadosAtleta atleta={a} pros={d.pros} yo={yo} onCambio={guardado} />}
 
             {tab === 'alertas' && (
               <Card>
@@ -182,10 +170,6 @@ export default function FichaAtleta({ dni, yo, onCambio }) {
             {modal?.plan && <FormPlan dniAtleta={a.dni_atleta} inicial={modal.plan} yo={yo} profesionales={d.pros} carreras={d.carreras} onCerrar={cerrar} onGuardado={guardado} />}
             {modal?.borrarPlan && <Confirmar texto={`Se eliminará el plan «${modal.borrarPlan.objetivo}» con todos sus días, sesiones, pautas, comidas y check-ins.`} onNo={cerrar}
               onSi={async () => { if (await run(() => q(sb.from('plan_preparacion').delete().eq('clave_plan', modal.borrarPlan.clave_plan)), 'Plan eliminado')) guardado() }} />}
-            {modal === 'cribado' && <FormCribado dniAtleta={a.dni_atleta} yo={yo} profesionales={d.pros} onCerrar={cerrar} onGuardado={guardado} />}
-            {modal?.cribado && <FormCribado dniAtleta={a.dni_atleta} inicial={modal.cribado} yo={yo} profesionales={d.pros} onCerrar={cerrar} onGuardado={guardado} />}
-            {modal?.borrarCribado && <Confirmar texto="Se eliminará este cribado." onNo={cerrar}
-              onSi={async () => { if (await run(() => q(sb.from('cribado').delete().eq('clave_cribado', modal.borrarCribado.clave_cribado)), 'Cribado eliminado')) guardado() }} />}
           </>
         )
       })()}

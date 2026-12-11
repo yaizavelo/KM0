@@ -14,6 +14,8 @@ App web para el seguimiento de atletas. La usan los atletas y su equipo de profe
 | Crea planes (los días se generan solos) | Hace su check-in diario |
 | Define cada día: tipo, sesiones de fuerza/resistencia y pauta nutricional | Registra lo que come |
 | Ve check-ins, comidas, tendencias y cribados | Marca sus sesiones como hechas |
+| Asigna encuestas, revisa las respuestas y activa alertas | Responde las encuestas desde su app |
+| Escribe un mensaje motivador (con foto) a cada atleta | Ve su mensaje cada día en «Hoy» |
 | Atiende alertas y activa apoyos | Ve su plan completo y los apoyos activados |
 
 ## Cómo se entra por primera vez

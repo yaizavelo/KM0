@@ -13,3 +13,10 @@ export const MODALIDADES = { carrera: 'Carrera', bici: 'Bici', natacion: 'Nataci
 export const TIPOS_APOYO = { entrenamiento: 'Entrenamiento', psicologico: 'Psicológico', nutricional: 'Nutricional', medico: 'Médico', otro: 'Otro' }
 export const GRAVEDAD = { alta: { t: 'Alta', c: 'var(--rojo)' }, media: { t: 'Media', c: 'var(--naranja)' }, baja: { t: 'Baja', c: 'var(--amarillo)' } }
 export const ANIMO = ['', 'Muy mal', 'Mal', 'Normal', 'Bien', 'Muy bien']
+export const TIPOS_ENCUESTA = { tca: 'Cribado TCA', bienestar: 'Bienestar', otro: 'Otra' }
+export const TIPOS_RESPUESTA = { escala: 'Escala de puntos', si_no: 'Sí / No', texto: 'Texto libre' }
+export const ESTADO_CRIBADO = {
+  pendiente: { t: 'Esperando al atleta', c: 'var(--amarillo)' },
+  completado: { t: 'Por revisar', c: 'var(--naranja)' },
+  revisado: { t: 'Revisado', c: 'var(--descarga)' },
+}

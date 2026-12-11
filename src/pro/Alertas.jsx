@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BellRing, CheckCircle2, LifeBuoy, Moon, Activity, Smile, HeartPulse } from 'lucide-react'
+import { BellRing, CheckCircle2, LifeBuoy, Moon, Activity, Smile, HeartPulse, FileHeart } from 'lucide-react'
 import { sb, q } from '../lib/supabase'
 import { ir } from '../lib/ruta'
 import { GRAVEDAD, TIPOS_APOYO, ESPECIALIDADES } from '../lib/catalogos'
@@ -7,7 +7,7 @@ import { fMedia, fCorta, hora } from '../lib/fechas'
 import { Badge, Btn, Card, Empty, Estado, Tabs, Titulo, useAccion, useCarga } from '../ui/ui'
 import { FormApoyo } from './formularios'
 
-export const ICONO_ALERTA = { 'sueño': Moon, dolor: Activity, 'ánimo': Smile, 'frecuencia cardiaca': HeartPulse }
+export const ICONO_ALERTA = { 'sueño': Moon, dolor: Activity, 'ánimo': Smile, 'frecuencia cardiaca': HeartPulse, cribado: FileHeart }
 
 export function AlertaItem({ a, onCambio, conAtleta = true }) {
   const [apoyo, setApoyo] = useState(false)
@@ -24,7 +24,7 @@ export function AlertaItem({ a, onCambio, conAtleta = true }) {
           {a.estado === 'atendida' && <Badge c="var(--descarga)">Atendida</Badge>}
         </div>
         <div>{a.descripcion}</div>
-        <small className="mute">Check-in del {fMedia(a.fecha_checkin)} · {hora(a.hora_checkin)}</small>
+        <small className="mute">{a.clave_cribado ? `Encuesta · ${fMedia(a.fecha_alerta)}` : `Check-in del ${fMedia(a.fecha_checkin)} · ${hora(a.hora_checkin)}`}</small>
         {a.apoyos?.length > 0 && <div className="small" style={{ marginTop: 4 }}>{a.apoyos.map((p) => <div key={p.clave_apoyo}><LifeBuoy size={14} style={{ verticalAlign: -2 }} /> <b>{TIPOS_APOYO[p.tipo_apoyo]}</b>: {p.descripcion}</div>)}</div>}
       </div>
       {a.estado === 'pendiente' && onCambio && (

@@ -5,8 +5,10 @@ import { hoy, fLarga, diasEntre, hora } from '../lib/fechas'
 import { TIPOS_DIA, ANIMO, TIPOS_APOYO } from '../lib/catalogos'
 import { Badge, Barra, Btn, Card, useAccion } from '../ui/ui'
 import { DetalleSesion, Macros } from '../pro/PlanDetalle'
+import { TarjetaMensaje } from '../ui/Motivacion'
+import { AvisoEncuestas } from './Encuesta'
 
-export default function Hoy({ d, yo, recargar }) {
+export default function Hoy({ d, yo, recargar, firma }) {
   const h = hoy()
   const [run, ocupado] = useAccion()
   const dia = d.dias.find((x) => x.fecha === h)
@@ -26,6 +28,9 @@ export default function Hoy({ d, yo, recargar }) {
         {dia && <div style={{ marginTop: 12 }}><Badge c={TIPOS_DIA[dia.tipo_dia].c}>Hoy: {TIPOS_DIA[dia.tipo_dia].t}</Badge></div>}
         {dia?.observaciones && <p style={{ marginTop: 8 }}>{dia.observaciones}</p>}
       </div>
+
+      <TarjetaMensaje m={d.mensaje} firma={firma} />
+      <AvisoEncuestas pendientes={d.pendientes} />
 
       {!dia ? (
         <Card><p style={{ margin: 0 }}>Hoy no forma parte de tu plan ({d.plan.fecha_inicio > h ? 'empieza más adelante' : 'ya terminó'}). Puedes verlo entero en <b>Mi plan</b>.</p></Card>

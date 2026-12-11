@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { Home, Users, Flag, BellRing, UserCog } from 'lucide-react'
+import { Home, Users, Flag, BellRing, UserCog, ClipboardList } from 'lucide-react'
 import { sb } from '../lib/supabase'
 import { useRuta } from '../lib/ruta'
 import { ESPECIALIDADES } from '../lib/catalogos'
@@ -11,6 +11,7 @@ import PlanDetalle from './PlanDetalle'
 import Carreras from './Carreras'
 import Alertas from './Alertas'
 import Equipo from './Equipo'
+import Encuestas from './Encuestas'
 
 export default function ProApp({ yo, onSalir }) {
   const [seccion, param] = useRuta()
@@ -30,6 +31,7 @@ export default function ProApp({ yo, onSalir }) {
     ['inicio', 'Inicio', Home],
     ['atletas', 'Atletas', Users],
     ['alertas', 'Alertas', BellRing, pendientes],
+    ['encuestas', 'Encuestas', ClipboardList],
     ['carreras', 'Carreras', Flag],
     ['equipo', 'Equipo', UserCog],
   ]
@@ -40,6 +42,7 @@ export default function ProApp({ yo, onSalir }) {
   else if (seccion === 'carreras') vista = <Carreras />
   else if (seccion === 'alertas') vista = <Alertas onCambio={avisar} />
   else if (seccion === 'equipo') vista = <Equipo yo={yo} />
+  else if (seccion === 'encuestas') vista = <Encuestas yo={yo} />
   else vista = <Inicio yo={yo} onCambio={avisar} />
 
   return <Shell items={items} actual={activo} nombre={yo.nombre} rol={ESPECIALIDADES[yo.especialidad]} onSalir={onSalir}>{vista}</Shell>
