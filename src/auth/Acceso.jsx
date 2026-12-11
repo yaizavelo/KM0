@@ -3,31 +3,31 @@ import { LogIn, UserPlus, KeyRound, MailCheck } from 'lucide-react'
 import { sb, msgError } from '../lib/supabase'
 import { Btn, Field, Tabs, useToast } from '../ui/ui'
 
+// Perfil de altimetría de un maratón (puntos x, y)
+const PERFIL = [[0, 62], [40, 58], [80, 64], [120, 50], [160, 54], [200, 36], [240, 42], [280, 30], [320, 44], [360, 40], [400, 52], [440, 46], [480, 58], [520, 54], [560, 60], [600, 56]]
+const linea = PERFIL.map(([x, y], i) => `${i ? 'L' : 'M'}${x} ${y}`).join(' ')
+
 const Lado = () => (
   <div className="izq">
-    <div className="izq-top">
-      <div className="row marca-acc"><img src="/km0.svg" alt="" width="40" /><b>KM0</b></div>
-      <h1>Cada kilómetro<br />empieza en <em>cero.</em></h1>
+    <div className="row marca-acc"><img src="/km0.svg" alt="" width="36" /><b>KM0</b></div>
+
+    <div className="dorsal" aria-hidden>
+      <i className="pin a" /><i className="pin b" /><i className="pin c" /><i className="pin d" />
+      <div className="d-top"><span>Temporada 26/27</span><span>Salida · 00:00</span></div>
+      <div className="d-num"><small>KM</small>0</div>
+      <div className="d-pie"><span>Plan · Check-in · Nutrición</span><span className="chip-cod" /></div>
+    </div>
+
+    <div className="izq-txt">
+      <h1>Cada kilómetro empieza en cero</h1>
       <p>Planes, entrenos, nutrición y bienestar del atleta, en un solo sitio y con todo su equipo.</p>
     </div>
-    <svg className="paisaje" viewBox="0 0 600 360" preserveAspectRatio="xMidYMax slice" aria-hidden>
-      <defs>
-        <linearGradient id="carretera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#fff" stopOpacity=".15" /><stop offset="1" stopColor="#fff" stopOpacity=".75" /></linearGradient>
-      </defs>
-      <circle cx="300" cy="178" r="78" fill="#fff" opacity=".45" />
-      <path d="M0 175 Q150 135 300 168 T600 160 V360 H0Z" fill="#efa8c2" opacity=".45" />
-      <path d="M0 200 Q170 172 330 190 T600 186 V360 H0Z" fill="#e58eaf" opacity=".35" />
-      <polygon points="292,178 308,178 470,360 130,360" fill="url(#carretera)" />
-      <path d="M300 186 L300 360" stroke="#d6457c" strokeWidth="5" strokeDasharray="16 16" opacity=".55" />
-      <g transform="translate(418 214)">
-        <ellipse cx="52" cy="140" rx="64" ry="9" fill="#a8325e" opacity=".18" />
-        <path d="M0 138 V52 a52 52 0 0 1 104 0 V138 Z" fill="#fff" />
-        <path d="M0 62 V52 a52 52 0 0 1 104 0 V62 Z" fill="#d6457c" />
-        <rect x="0" y="62" width="104" height="10" fill="#a8325e" />
-        <text x="52" y="100" textAnchor="middle" fontFamily="Barlow Condensed, Inter, sans-serif" fontWeight="700" fontSize="20" fill="#a8325e" letterSpacing="2">KM</text>
-        <text x="52" y="132" textAnchor="middle" fontFamily="Barlow Condensed, Inter, sans-serif" fontWeight="700" fontSize="36" fill="#a8325e">0</text>
-      </g>
+
+    <svg className="perfil" viewBox="0 0 600 90" preserveAspectRatio="none" aria-hidden>
+      <path d={`${linea} L600 90 L0 90 Z`} fill="#a8325e" opacity=".08" />
+      <path d={linea} fill="none" stroke="#a8325e" strokeWidth="2" vectorEffect="non-scaling-stroke" />
     </svg>
+    <div className="perfil-km" aria-hidden><span>0</span><span>10</span><span>21</span><span>30</span><span>42,2 km</span></div>
   </div>
 )
 

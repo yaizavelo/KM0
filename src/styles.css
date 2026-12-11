@@ -276,25 +276,42 @@ input[type=range] { accent-color: #d6457c }
 .cc-dia.pasado .n { opacity: .45 }
 .cc-dia.pasado.con { background: color-mix(in srgb, var(--competi) 5%, white) }
 
-/* ───── Portada ───── */
-.auth .izq { background: linear-gradient(170deg, #fdeef4 0%, #f9d6e3 55%, #f3bfd2 100%); padding: 44px 48px 0; justify-content: flex-start; gap: 0 }
-.izq-top { position: relative; z-index: 1; max-width: 520px }
-.marca-acc { gap: 10px; margin-bottom: clamp(28px, 6vh, 64px) }
-.marca-acc b { font: 700 26px 'Barlow Condensed', sans-serif; letter-spacing: .02em }
-.auth .izq h1 { font-size: clamp(44px, 5.4vw, 72px); line-height: .98; letter-spacing: -.01em }
-.auth .izq h1 em { font-style: normal; color: #d6457c }
-.auth .izq p { font-size: 17px; margin: 16px 0 0; opacity: .8; max-width: 400px }
-.cita { margin: 28px 0 0; padding: 0 0 0 4px; position: relative }
-.cita .comilla { position: absolute; left: -6px; top: -26px; font: 700 84px/1 'Barlow Condensed', Georgia, serif; color: #d6457c; opacity: .35 }
-.cita blockquote { margin: 0; padding-left: 26px; font: 600 clamp(20px, 2vw, 24px)/1.25 'Barlow Condensed', Inter, sans-serif; color: var(--rosaink); max-width: 420px }
-.cita figcaption { margin-top: 8px; padding-left: 26px; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: #a8325e }
-.cita figcaption::before { content: ""; display: inline-block; width: 22px; height: 2px; background: #d6457c; vertical-align: middle; margin-right: 8px }
-.paisaje { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 44%; min-height: 220px }
-@media (max-height: 760px) { .paisaje { height: 36% } }
+/* ───── Portada: dorsal de carrera ───── */
+.auth .izq { background: #f7cfdc; padding: 40px 48px 28px; display: flex; flex-direction: column; justify-content: space-between; gap: 28px; overflow: hidden }
+.marca-acc { gap: 10px }
+.marca-acc b { font: 700 24px 'Barlow Condensed', sans-serif; letter-spacing: .03em }
+.dorsal { position: relative; align-self: center; width: min(420px, 100%); background: #fff; border-radius: 6px; transform: rotate(-3deg); box-shadow: 0 1px 0 #e7b3c5, 0 18px 40px -18px #7a1f45aa; padding: 0 0 14px }
+.dorsal .pin { position: absolute; width: 22px; height: 9px; border-radius: 6px; background: linear-gradient(#e9ecef, #aeb4ba); box-shadow: inset 0 0 0 1.5px #8c949b }
+.dorsal .pin::after { content: ""; position: absolute; right: -4px; top: 1px; width: 7px; height: 7px; border-radius: 50%; background: #8c949b }
+.dorsal .pin.a { left: 10px; top: 8px; transform: rotate(-20deg) } .dorsal .pin.b { right: 14px; top: 8px; transform: rotate(18deg) }
+.dorsal .pin.c { left: 10px; bottom: 10px; transform: rotate(16deg) } .dorsal .pin.d { right: 14px; bottom: 10px; transform: rotate(-14deg) }
+.d-top { display: flex; justify-content: space-between; background: #a8325e; color: #fff; margin: 28px 0 0; padding: 7px 18px; font: 600 13px 'Barlow Condensed', Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase }
+.d-num { text-align: center; font: 700 clamp(120px, 15vw, 176px)/.9 'Barlow Condensed', Inter, sans-serif; color: #3a1626; letter-spacing: -.02em; padding: 10px 0 4px }
+.d-num small { font-size: .26em; letter-spacing: .1em; vertical-align: .9em; margin-right: 8px; color: #a8325e }
+.d-pie { display: flex; justify-content: space-between; align-items: center; margin: 0 18px; padding-top: 10px; border-top: 2px dashed #ecc5d3; font: 600 12px 'Barlow Condensed', Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #7a5a68 }
+.chip-cod { width: 84px; height: 18px; background: repeating-linear-gradient(90deg, #3a1626 0 2px, transparent 2px 4px, #3a1626 4px 5px, transparent 5px 8px) }
+.izq-txt h1 { font: 700 clamp(40px, 4.6vw, 64px)/.95 'Barlow Condensed', Inter, sans-serif; text-transform: uppercase; letter-spacing: .005em; color: #3a1626; max-width: 480px }
+.izq-txt p { margin: 12px 0 0; font-size: 16px; color: #6b3a4f; max-width: 400px }
+.perfil { width: calc(100% + 96px); margin: 0 -48px -8px; height: 70px; display: block }
+.perfil-km { display: flex; justify-content: space-between; font: 600 11px Inter, sans-serif; color: #a8325e; letter-spacing: .04em; margin-top: -2px }
+@media (max-height: 780px) { .d-num { font-size: 112px } .dorsal { width: min(360px, 100%) } }
 @media (max-width: 800px) {
-  .auth .izq { padding: 24px 22px 150px }
-  .marca-acc { margin-bottom: 18px }
-  .auth .izq h1 { font-size: 40px }
-  .paisaje { height: 150px; min-height: 0 }
-  .cita { margin-top: 22px }
+  .auth .izq { padding: 20px 20px 16px; gap: 18px }
+  .dorsal { width: min(300px, 86%) }
+  .d-num { font-size: 104px }
+  .izq-txt h1 { font-size: 38px }
+  .perfil { width: calc(100% + 40px); margin: 0 -20px -6px; height: 46px }
+}
+.auth .izq { gap: 20px; min-height: 100vh }
+.d-top span, .d-pie span { white-space: nowrap }
+.chip-cod { margin-right: 16px }
+.d-num { font-size: clamp(108px, 12.5vw, 156px) }
+.izq-txt h1 { font-size: clamp(38px, 4.2vw, 58px) }
+@media (max-width: 800px) {
+  .auth .izq { min-height: 0 }
+  .d-top { font-size: 11px; padding: 6px 12px; letter-spacing: .08em; margin-top: 24px }
+  .d-pie { font-size: 10px; margin: 0 12px; letter-spacing: .06em }
+  .chip-cod { width: 60px; margin-right: 14px }
+  .izq-txt p { display: none }
+  .perfil-km { font-size: 10px }
 }
