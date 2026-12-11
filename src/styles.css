@@ -237,3 +237,41 @@ input[type=range] { accent-color: #d6457c }
 @media (max-width: 860px) { .bottom button.on::before { background: #d6457c } }
 .hero .km { border-top-color: #d6457c }
 :focus-visible { outline-color: #d6457c }
+
+/* ───── Calendario de carreras (Inicio) ───── */
+.cc-cab { display: flex; align-items: center; gap: 4px; margin-bottom: 10px; flex-wrap: wrap }
+.cc-cab h3 { font-size: 26px; min-width: 190px; text-align: center }
+.cc-meses { display: flex; gap: 4px; align-items: center; overflow-x: auto; padding-bottom: 6px; margin-bottom: 6px; scrollbar-width: thin }
+.cc-mes { flex: none; border: 1px solid var(--linea); background: var(--sup); border-radius: 99px; min-height: 36px; padding: 0 12px; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--mute); position: relative; display: inline-flex; align-items: center; gap: 6px }
+.cc-mes:hover { border-color: var(--verde); color: var(--ink) }
+.cc-mes.actual { color: var(--verde) }
+.cc-mes.on { background: var(--verde); border-color: var(--verde); color: #fff }
+.cc-n { font-style: normal; background: var(--competi); color: #fff; border-radius: 99px; font-size: 11px; min-width: 18px; height: 18px; display: inline-grid; place-items: center; padding: 0 5px }
+.cc-mes.on .cc-n { background: #fff; color: var(--verde) }
+.cc-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px }
+.cc-grid .dow { font-size: 12px; color: var(--mute); text-align: center; font-weight: 600 }
+.cc-dia { min-height: 92px; border: 1px solid var(--linea); border-radius: 10px; background: var(--sup); padding: 6px; display: flex; flex-direction: column; gap: 4px; cursor: pointer; transition: border-color .15s }
+.cc-dia:hover { border-color: var(--verde) }
+.cc-dia.vacio { background: none; border: 0; cursor: default }
+.cc-dia.pasado { background: var(--bg); color: var(--mute) }
+.cc-dia.hoy { outline: 2px solid #d6457c; outline-offset: 1px }
+.cc-dia.hoy .n { background: #d6457c; color: #fff; border-radius: 99px; padding: 0 7px; align-self: flex-start }
+.cc-dia .n { font-weight: 700; font-size: 14px }
+.cc-dia.con { background: color-mix(in srgb, var(--competi) 7%, white) }
+.cc-ev { display: flex; align-items: center; gap: 4px; background: var(--competi); color: #fff; border: 0; border-radius: 6px; padding: 3px 6px; font: 600 12px Inter, sans-serif; cursor: pointer; text-align: left; width: 100% }
+.cc-ev span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
+.cc-ev svg { flex: none }
+.cc-dia.pasado .cc-ev { opacity: .6 }
+.cc-lista { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--linea) }
+.cc-fecha { width: 52px; height: 52px; border-radius: 12px; background: color-mix(in srgb, var(--competi) 12%, white); color: var(--competi); display: grid; place-items: center; align-content: center; font-size: 12px; font-weight: 600; line-height: 1.1; flex: none }
+.cc-fecha b { font: 700 22px 'Barlow Condensed', sans-serif }
+@media (max-width: 600px) {
+  .cc-cab h3 { font-size: 22px; min-width: 0; flex: 1 }
+  .cc-grid { gap: 3px }
+  .cc-dia { min-height: 48px; padding: 4px 2px; align-items: center }
+  .cc-ev { width: 10px; height: 10px; padding: 0; border-radius: 50% }
+  .cc-ev span, .cc-ev svg { display: none }
+}
+.cc-dia.pasado { background: var(--sup) }
+.cc-dia.pasado .n { opacity: .45 }
+.cc-dia.pasado.con { background: color-mix(in srgb, var(--competi) 5%, white) }

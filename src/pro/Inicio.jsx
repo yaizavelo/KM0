@@ -5,19 +5,21 @@ import { hoy, fLarga, fMedia, diasEntre } from '../lib/fechas'
 import { ANIMO, TIPOS_CARRERA } from '../lib/catalogos'
 import { Badge, Btn, Card, Empty, Estado, Stat, Titulo, useCarga } from '../ui/ui'
 import { AlertaItem, cargarAlertas } from './Alertas'
+import CalendarioCarreras from './CalendarioCarreras'
 
 export default function Inicio({ yo, onCambio }) {
   const h = hoy()
   const c = useCarga(async () => {
-    const [atletas, diasHoy, checkins, sesiones, carreras, alertas] = await Promise.all([
+    const [atletas, diasHoy, checkins, sesiones, carreras, planes, alertas] = await Promise.all([
       q(sb.from('atleta').select('dni_atleta,nombre,deporte').order('nombre')),
       q(sb.from('dia_plan').select('dni_atleta,tipo_dia,clave_plan').eq('fecha', h)),
       q(sb.from('checkin').select('*').eq('fecha_checkin', h)),
       q(sb.from('sesion').select('clave_sesion,tipo,completada,dni_atleta').eq('fecha', h)),
-      q(sb.from('carrera').select('*').gte('fecha_carrera', h).order('fecha_carrera').limit(4)),
+      q(sb.from('carrera').select('*').order('fecha_carrera')),
+      q(sb.from('plan_preparacion').select('dni_atleta,nombre_carrera,fecha_carrera')),
       cargarAlertas((x) => x.eq('estado', 'pendiente')),
     ])
-    return { atletas, diasHoy, checkins, sesiones, carreras, alertas }
+    return { atletas, diasHoy, checkins, sesiones, carreras, planes, alertas }
   }, [])
   const cambio = () => { c.recargar(); onCambio() }
   const d = c.data
@@ -69,15 +71,8 @@ export default function Inicio({ yo, onCambio }) {
             </div>
 
             <Card>
-              <header><h3>Próximas carreras</h3><Btn v="ghost" onClick={() => ir('carreras')}>Gestionar <ChevronRight size={16} /></Btn></header>
-              {!d.carreras.length ? <Empty icon={Flag} titulo="No hay carreras próximas" /> : (
-                <div className="grid g4">{d.carreras.map((r) => (
-                  <div key={r.nombre_carrera + r.fecha_carrera} className="stat" style={{ '--s': 'var(--competi)' }}>
-                    <Flag size={22} aria-hidden /><b>{diasEntre(h, r.fecha_carrera)} días</b>
-                    <span style={{ gridColumn: 2 }}>{r.nombre_carrera}<br />{fMedia(r.fecha_carrera)}{r.tipo_carrera ? ` · ${TIPOS_CARRERA[r.tipo_carrera]}` : ''}</span>
-                  </div>
-                ))}</div>
-              )}
+              <header><h3>Calendario de carreras</h3><Btn v="ghost" onClick={() => ir('carreras')}>Gestionar <ChevronRight size={16} /></Btn></header>
+              <CalendarioCarreras carreras={d.carreras} planes={d.planes} atletas={d.atletas} onCambio={cambio} />
             </Card>
           </div>
         )}

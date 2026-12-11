@@ -77,9 +77,9 @@ export function FormProfesional({ inicial, onGuardado, onCerrar }) {
 }
 
 // ───── CARRERA ─────
-export function FormCarrera({ inicial, onGuardado, onCerrar }) {
+export function FormCarrera({ inicial, fechaInicial, onGuardado, onCerrar }) {
   const editando = !!inicial
-  const [v, set] = useForm({ nombre_carrera: '', fecha_carrera: '', distancia_km: '', lugar: '', tipo_carrera: 'asfalto', ...Object.fromEntries(Object.entries(inicial || {}).map(([k, x]) => [k, x ?? ''])) })
+  const [v, set] = useForm({ nombre_carrera: '', fecha_carrera: fechaInicial || '', distancia_km: '', lugar: '', tipo_carrera: 'asfalto', ...Object.fromEntries(Object.entries(inicial || {}).map(([k, x]) => [k, x ?? ''])) })
   const [run, ocupado] = useAccion()
   const enviar = async (e) => {
     e.preventDefault()
