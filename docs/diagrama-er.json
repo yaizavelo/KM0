@@ -1,0 +1,951 @@
+{
+ "ents": [
+  {
+   "id": "crib",
+   "name": "CRIBADO TCA/ENCUESTA",
+   "area": "per",
+   "x": 220,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "DNI profesional",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Clave cribado",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Fecha realización",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Nombre cuestionario",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Resultado",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Observaciones",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "atl",
+   "name": "ATLETA",
+   "area": "per",
+   "x": 780,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "DNI profesional",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Nombre",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Fecha de nacimiento",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Sexo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Altura",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Peso",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Deporte",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Contacto (email, teléfono...)",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "prof",
+   "name": "PROFESIONAL",
+   "area": "per",
+   "x": 780,
+   "y": 910,
+   "attrs": [
+    {
+     "n": "DNI profesional",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Nombre",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Especialidad (entrenador, psicólogo, nutricionista)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Contacto (email, teléfono...)",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "car",
+   "name": "CARRERA",
+   "area": "pla",
+   "x": 1340,
+   "y": 170,
+   "attrs": [
+    {
+     "n": "Nombre de la carrera",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Fecha de la carrera",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Distancia de la carrera",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Lugar de la carrera",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Tipo de carrera (asfalto, trail...)",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "name": "PLAN DE PREPARACIÓN",
+   "area": "pla",
+   "x": 1340,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "DNI profesional",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha de inicio",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Fecha de fin",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Objetivo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Descripción objetivo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Nombre de la carrera",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha de la carrera",
+     "k": false,
+     "f": true
+    }
+   ]
+  },
+  {
+   "id": "dia",
+   "name": "DÍA \"X\" DEL PLAN",
+   "area": "pla",
+   "x": 1920,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Tipo de día (carga, descanso...)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Observaciones",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "reg",
+   "name": "REGISTRO DE LA PAUTA NUTRICIONAL",
+   "area": "nut",
+   "x": 1740,
+   "y": 900,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha del registro",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Hora del registro",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Kcal",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": false,
+     "f": true
+    }
+   ]
+  },
+  {
+   "id": "pau",
+   "name": "PAUTA NUTRICIONAL (DIARIA)",
+   "area": "nut",
+   "x": 1630,
+   "y": 1300,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "DNI profesional",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha de la pauta",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Kcal",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Macronutrientes (proteínas...)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Hidratación (litros)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Suplementación",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Observaciones",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "ses",
+   "name": "SESIÓN (ENTRENO)",
+   "area": "ent",
+   "x": 2250,
+   "y": 910,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Clave de la sesión",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Hora de inicio",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Hora de finalización",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Tipo (fuerza/ resistencia)",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "fue",
+   "name": "EJERCICIO DE FUERZA",
+   "area": "ent",
+   "x": 2020,
+   "y": 1320,
+   "attrs": [
+    {
+     "n": "Clave de la sesión",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Nombre del ejercicio",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Series",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Repeticiones",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Carga (kg)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Descanso entre series (minutos)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "RIR",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "res",
+   "name": "ENTRENAMIENTO DE RESISTENCIA",
+   "area": "ent",
+   "x": 2480,
+   "y": 1320,
+   "attrs": [
+    {
+     "n": "Clave de la sesión",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Zonas de frecuencia cardiaca",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Modalidad (carrera/bici...)",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Distancia (km)",
+     "k": false,
+     "f": false
+    }
+   ]
+  },
+  {
+   "id": "chk",
+   "name": "CHECK-IN DIARIO",
+   "area": "seg",
+   "x": 2500,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Fecha del check-in",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Hora del check-in",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Horas de sueño",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Nivel de dolor muscular",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Estado de ánimo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Frecuencia cardiaca en reposo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Comentarios/Observaciones",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave del plan",
+     "k": true,
+     "f": true
+    }
+   ]
+  },
+  {
+   "id": "ale",
+   "name": "ALERTA",
+   "area": "seg",
+   "x": 3080,
+   "y": 520,
+   "attrs": [
+    {
+     "n": "DNI atleta",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Fecha de la alerta",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Hora de alerta",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Tipo de alerta",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Clave alerta",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Nivel de gravedad",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Descripción",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Fecha del check-in",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Hora del check-in",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Clave del plan",
+     "k": false,
+     "f": true
+    }
+   ]
+  },
+  {
+   "id": "apo",
+   "name": "APOYO",
+   "area": "seg",
+   "x": 3080,
+   "y": 1000,
+   "attrs": [
+    {
+     "n": "ID profesional",
+     "k": false,
+     "f": true
+    },
+    {
+     "n": "Clave de apoyo",
+     "k": true,
+     "f": false
+    },
+    {
+     "n": "Tipo de apoyo",
+     "k": false,
+     "f": false
+    },
+    {
+     "n": "Descripción",
+     "k": false,
+     "f": false
+    }
+   ]
+  }
+ ],
+ "rels": [
+  {
+   "id": "r5",
+   "name": "responde",
+   "x": 500,
+   "y": 520,
+   "attrs": [],
+   "links": [
+    {
+     "e": "atl",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "crib",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r4",
+   "name": "revisa",
+   "x": 220,
+   "y": 910,
+   "attrs": [],
+   "links": [
+    {
+     "e": "prof",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "crib",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r1",
+   "name": "supervisa",
+   "x": 780,
+   "y": 745,
+   "attrs": [],
+   "links": [
+    {
+     "e": "prof",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "atl",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r2",
+   "name": "sigue",
+   "x": 1060,
+   "y": 520,
+   "attrs": [],
+   "links": [
+    {
+     "e": "atl",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "plan",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r3",
+   "name": "prescribe",
+   "x": 1060,
+   "y": 745,
+   "attrs": [],
+   "links": [
+    {
+     "e": "prof",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "plan",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r6",
+   "name": "diseña",
+   "x": 780,
+   "y": 1300,
+   "attrs": [],
+   "links": [
+    {
+     "e": "prof",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "pau",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r7",
+   "name": "prepara",
+   "x": 1340,
+   "y": 325,
+   "attrs": [],
+   "links": [
+    {
+     "e": "plan",
+     "c": "N",
+     "o": true
+    },
+    {
+     "e": "car",
+     "c": "1",
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "r9",
+   "name": "se divide en",
+   "x": 1630,
+   "y": 520,
+   "attrs": [],
+   "links": [
+    {
+     "e": "plan",
+     "c": "1",
+     "o": true
+    },
+    {
+     "e": "dia",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r8",
+   "name": "rige",
+   "x": 1480,
+   "y": 745,
+   "attrs": [],
+   "links": [
+    {
+     "e": "plan",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "reg",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "name": "se anota",
+   "x": 1780,
+   "y": 745,
+   "attrs": [],
+   "links": [
+    {
+     "e": "dia",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "reg",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "name": "se archiva en",
+   "x": 1630,
+   "y": 1090,
+   "attrs": [],
+   "links": [
+    {
+     "e": "reg",
+     "c": "N",
+     "o": true
+    },
+    {
+     "e": "pau",
+     "c": "1",
+     "o": false
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "name": "incluye",
+   "x": 2070,
+   "y": 745,
+   "attrs": [],
+   "links": [
+    {
+     "e": "dia",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "ses",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "name": "tiene",
+   "x": 2210,
+   "y": 520,
+   "attrs": [],
+   "links": [
+    {
+     "e": "dia",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "chk",
+     "c": "1",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "name": "genera",
+   "x": 2790,
+   "y": 520,
+   "attrs": [],
+   "links": [
+    {
+     "e": "chk",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "ale",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "name": "activa",
+   "x": 3080,
+   "y": 800,
+   "attrs": [
+    {
+     "n": "Clave de apoyo",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Clave alerta",
+     "k": true,
+     "f": true
+    },
+    {
+     "n": "Fecha",
+     "k": false,
+     "f": false
+    }
+   ],
+   "links": [
+    {
+     "e": "ale",
+     "c": "N",
+     "o": false
+    },
+    {
+     "e": "apo",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "name": "abarca",
+   "x": 2120,
+   "y": 1105,
+   "attrs": [],
+   "links": [
+    {
+     "e": "ses",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "fue",
+     "c": "N",
+     "o": true
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "name": "comprende",
+   "x": 2350,
+   "y": 1105,
+   "attrs": [],
+   "links": [
+    {
+     "e": "ses",
+     "c": "1",
+     "o": false
+    },
+    {
+     "e": "res",
+     "c": "N",
+     "o": true
+    }
+   ]
+  }
+ ]
+}
